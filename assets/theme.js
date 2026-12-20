@@ -19,48 +19,6 @@
   });
   markTheme();
 
-  /* Ladder progress */
-  var KEY = "at-ladder";
-  var done = [];
-  try { done = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { done = []; }
-  var buttons = document.querySelectorAll(".climb");
-  var rects = document.querySelectorAll("#hero-ladder .rg");
-  var count = document.getElementById("progress-count");
-
-  function render() {
-    buttons.forEach(function (b) {
-      var n = Number(b.getAttribute("data-rung"));
-      var on = done.indexOf(n) !== -1;
-      b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.textContent = on ? "Added" : "Add this color";
-      var li = document.getElementById("rung-" + n);
-      if (li) li.classList.toggle("done", on);
-    });
-    rects.forEach(function (r) {
-      var n = Number(r.getAttribute("data-rung"));
-      r.classList.toggle("on", done.indexOf(n) !== -1);
-    });
-    if (count) {
-      count.textContent = done.length === 0 ? "Your palette is empty so far"
-        : done.length === 6 ? "Full palette, all 6 colors"
-        : done.length + " of 6 colors in your palette";
-    }
-  }
-  buttons.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var n = Number(b.getAttribute("data-rung"));
-      var i = done.indexOf(n);
-      if (i === -1) done.push(n); else done.splice(i, 1);
-      var li = document.getElementById("rung-" + n);
-      if (li && i === -1) {
-        li.classList.remove("just"); void li.offsetWidth; li.classList.add("just");
-      }
-      try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
-      render();
-    });
-  });
-  render();
-
   /* Highlight the section you are in */
   var links = document.querySelectorAll("#jump a");
   var map = {};
