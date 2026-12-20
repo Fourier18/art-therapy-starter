@@ -32,7 +32,7 @@
       var n = Number(b.getAttribute("data-rung"));
       var on = done.indexOf(n) !== -1;
       b.setAttribute("aria-pressed", on ? "true" : "false");
-      b.textContent = on ? "Climbed" : "I've climbed this";
+      b.textContent = on ? "Added" : "Add this color";
       var li = document.getElementById("rung-" + n);
       if (li) li.classList.toggle("done", on);
     });
@@ -41,9 +41,9 @@
       r.classList.toggle("on", done.indexOf(n) !== -1);
     });
     if (count) {
-      count.textContent = done.length === 6
-        ? "All 6 rungs climbed"
-        : done.length + " of 6 rungs climbed";
+      count.textContent = done.length === 0 ? "Your palette is empty so far"
+        : done.length === 6 ? "Full palette, all 6 colors"
+        : done.length + " of 6 colors in your palette";
     }
   }
   buttons.forEach(function (b) {
@@ -51,6 +51,10 @@
       var n = Number(b.getAttribute("data-rung"));
       var i = done.indexOf(n);
       if (i === -1) done.push(n); else done.splice(i, 1);
+      var li = document.getElementById("rung-" + n);
+      if (li && i === -1) {
+        li.classList.remove("just"); void li.offsetWidth; li.classList.add("just");
+      }
       try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {}
       render();
     });

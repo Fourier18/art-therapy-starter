@@ -4,18 +4,15 @@ layout: default
 <section class="hero" id="top">
   <div class="hero-text">
     <h1>Art therapy, one rung at a time</h1>
-    <p class="lede">A reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and builds, step by step, toward more specialized and technical texts.</p>
-    <p class="progress-line"><span id="progress-count">0 of 6 rungs climbed</span></p>
+    <p class="lede">A laid-back reading ladder for the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and leads gradually toward more specialized texts. Climb as far as you feel like, in whatever order you like.</p>
+    <p class="made-for">Made for Seth, to dip into whenever.</p>
+    <p class="progress-line"><span id="progress-count">Your palette is empty so far</span></p>
   </div>
-  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs. Rungs fill in as you mark them climbed.">
+  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs. Each rung takes on a colour when you add it to your palette.">
     <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
     <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
-    <rect class="rg" data-rung="6" x="28" y="14" width="64" height="26" rx="3"/>
-    <rect class="rg" data-rung="5" x="28" y="48" width="64" height="26" rx="3"/>
-    <rect class="rg" data-rung="4" x="28" y="82" width="64" height="26" rx="3"/>
-    <rect class="rg" data-rung="3" x="28" y="116" width="64" height="26" rx="3"/>
-    <rect class="rg" data-rung="2" x="28" y="150" width="64" height="26" rx="3"/>
-    <rect class="rg" data-rung="1" x="28" y="184" width="64" height="26" rx="3"/>
+    {% for r in site.data.ladder %}{% assign off = r.n | minus: 1 | times: 34 %}<rect class="rg" data-rung="{{ r.n }}" style="--p:{{ r.color }}" x="28" y="{{ 184 | minus: off }}" width="64" height="26" rx="3"/>
+    {% endfor %}
   </svg>
 </section>
 
@@ -35,11 +32,12 @@ layout: default
 
 <section id="ladder" class="block">
   <h2>The ladder</h2>
-  <p class="intro">Six rungs. Stay on one as long as you like, and move up when the book in your hands starts to feel easy. Tap "I've climbed this" to mark a rung and fill in the ladder at the top. Your progress is saved in this browser.</p>
+  <p class="intro">No schedule and no test. Take whichever rung looks interesting, in any order, and skip the rest. If you like keeping track, tap "Add this color" on a rung and it paints the ladder at the top. That part is just for fun, and it stays in this browser.</p>
   <ol class="ladder">
     {% for r in site.data.ladder %}
-    <li class="rung" data-rung="{{ r.n }}" id="rung-{{ r.n }}">
+    <li class="rung" data-rung="{{ r.n }}" id="rung-{{ r.n }}" style="--p:{{ r.color }}">
       <article class="panel">
+        <span class="stamp" aria-hidden="true">{{ r.pigment }}</span>
         <div class="panel-head">
           <span class="num" aria-hidden="true">{{ r.n }}</span>
           <div>
@@ -51,7 +49,7 @@ layout: default
         <p class="next">{{ r.next }}</p>
         <div class="panel-foot">
           <span class="links">{% for l in r.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.text }}</a>{% endfor %}</span>
-          <button type="button" class="climb" aria-pressed="false" data-rung="{{ r.n }}">I've climbed this</button>
+          <button type="button" class="climb" aria-pressed="false" data-rung="{{ r.n }}" title="Tap again to undo">Add this color</button>
         </div>
       </article>
     </li>

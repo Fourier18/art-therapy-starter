@@ -56,10 +56,11 @@ h1 {
 }
 .lede { font-size: 1.3rem; line-height: 1.55; color: var(--muted); margin: 0 0 1rem; max-width: 34rem; }
 .progress-line { margin: 0; font-family: var(--display); font-weight: 500; font-size: .95rem; color: var(--accent); }
+.made-for { margin: 0 0 .9rem; font-family: var(--display); font-weight: 500; font-size: .95rem; color: var(--muted); }
 .hero-ladder { width: 100%; height: auto; }
 .hero-ladder .rail { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
 .hero-ladder .rg { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; transition: fill .35s ease; }
-.hero-ladder .rg.on { fill: var(--accent); }
+.hero-ladder .rg.on { fill: var(--p); }
 
 /* Section nav */
 .jump {
@@ -101,12 +102,23 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.2rem; line-heig
   background: var(--surface); border: 2px solid var(--ink); border-radius: 4px; z-index: 1;
   transition: background .3s ease;
 }
-.rung.done::before { background: var(--accent); }
+.rung.done::before { background: var(--p); }
 .panel {
   background: var(--surface); border: 2px solid var(--ink); border-radius: 8px;
   box-shadow: 5px 5px 0 var(--edge); padding: 1rem 1.15rem 1.05rem;
 }
-.rung.done .panel { background: color-mix(in srgb, var(--accent) 11%, var(--surface)); }
+.rung.done .panel { background: color-mix(in srgb, var(--p) 13%, var(--surface)); }
+.panel { position: relative; }
+.stamp {
+  position: absolute; top: .8rem; right: .9rem; display: none;
+  font-family: var(--display); font-weight: 700; font-size: .78rem; line-height: 1.1; text-align: center;
+  color: var(--ink); border: 2px solid var(--p); border-radius: 999px; padding: .35rem .7rem;
+  background: color-mix(in srgb, var(--p) 30%, var(--surface)); transform: rotate(-7deg);
+}
+.rung.done .stamp { display: block; }
+.rung.just .stamp { animation: stamp .35s cubic-bezier(.2,.9,.3,1.2); }
+@keyframes stamp { from { transform: rotate(-7deg) scale(1.9); opacity: 0; } to { transform: rotate(-7deg) scale(1); opacity: 1; } }
+.rung.done .panel-head { padding-right: 6.5rem; }
 .panel-head { display: flex; gap: .85rem; align-items: baseline; margin-bottom: .5rem; }
 .num { font-family: var(--display); font-weight: 700; font-size: 2.1rem; line-height: 1; color: var(--accent); min-width: 1.3rem; }
 .kind { margin: .1rem 0 0; font-family: var(--display); font-weight: 500; font-size: .9rem; color: var(--muted); }
@@ -120,7 +132,7 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.2rem; line-heig
   transition: background .2s ease, color .2s ease;
 }
 .climb:hover { background: color-mix(in srgb, var(--accent) 16%, transparent); }
-.climb[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.climb[aria-pressed="true"] { background: color-mix(in srgb, var(--p) 32%, var(--surface)); border-color: var(--p); color: var(--ink); }
 
 /* Resource lists */
 .items { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }

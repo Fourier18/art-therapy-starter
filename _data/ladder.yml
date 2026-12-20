@@ -1,35 +1,43 @@
 - n: 1
+  pigment: Rose madder
+  color: "#d6336c"
   title: A Graphic Guide to Art Therapy
   kind: Graphic guide
   why: The whole map in one sitting. It shows the key ideas, what happens in a session, and how people become art therapists, with the pictures doing real explanatory work.
-  next: Move up when the vocabulary starts to feel familiar.
+  next: If you want more, the next rung tells the stories behind the ideas.
   links:
     - text: Find the book
       url: https://www.lighthousebookshop.com/book/9781787753518
 
 - n: 2
+  pigment: Cadmium yellow
+  color: "#f2b705"
   title: Art Therapy, by Dave Edwards
   kind: Narrative prose
   why: A popular introduction that brings theory to life through case material and examples of real artwork made in sessions. It explains symbolism, play, transference and interpretation in plain language, and it reads like stories more than a textbook.
-  next: Move up when you want the history and the evidence behind the ideas.
+  next: If you want more, the next rung adds the history and the evidence.
   links:
     - text: Publisher page
       url: https://visus-uk.sagepub.com/en-gb/afr/node/55650/www.sagepub.com
 
 - n: 3
+  pigment: Viridian
+  color: "#1f9d8a"
   title: Introduction to Art Therapy, by Judith Rubin
   kind: Scholarly foundations
   why: A landmark text, praised for its clear, straightforward style. It tells the history of the field and explains how a trained art therapist differs from someone who simply offers therapeutic art activities.
-  next: Move up when you want to look things up by topic instead of reading straight through.
+  next: If you would rather look things up by topic, the handbooks are next.
   links:
     - text: Publisher page
       url: https://routledge.com/9780415960939
 
 - n: 4
+  pigment: Cobalt
+  color: "#3b6fe0"
   title: A handbook, by Case and Dalley or by Malchiodi
   kind: Reference
   why: Do not read these cover to cover. Pick a chapter that pulls at you, such as history, the brain, materials, or working with children, and follow your curiosity.
-  next: Move up when you want to compare schools of thought.
+  next: If you are curious how the different schools compare, try the next rung.
   links:
     - text: Case and Dalley
       url: https://www.taylorfrancis.com/books/9780415815802
@@ -37,19 +45,23 @@
       url: https://www.guilford.com/books/Handbook-of-Art-Therapy/Cathy-Malchiodi/9781609189754
 
 - n: 5
+  pigment: Ultramarine violet
+  color: "#7c4dd6"
   title: Art Therapy Theories, by Susan Hogan
   kind: Competing ideas
   why: The first book that sets schools of thought side by side, including Jungian, Freudian, Gestalt, person-centred, cognitive behavioural, mindfulness, feminist and social-action approaches. Expect to underline things and to disagree.
-  next: Move up when you are ready for specialist chapters written by many authors.
+  next: If you want to go deeper, the last rung has specialist chapters from many authors.
   links:
     - text: Publisher page
       url: https://www.taylorfrancis.com/books/9780415836340
 
 - n: 6
+  pigment: Cadmium orange
+  color: "#f07f1d"
   title: Approaches to Art Therapy, or Foundations of Art Therapy
   kind: Advanced
   why: Many contributing authors, plenty of case examples, and a dense academic style. Foundations (2022) is the most current and ends each chapter with reflection questions and exercises.
-  next: You are at the top. The side paths and the lists below keep going from here.
+  next: That is the top, and there is no need to rush up here. The side paths and lists below are good company.
   links:
     - text: Approaches (Rubin)
       url: https://www.routledge.com/9781138884557
