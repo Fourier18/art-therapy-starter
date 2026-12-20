@@ -10,7 +10,7 @@ The page has a theme picker (Light, Dark, Forest Green, Azure Night, Desert Suns
 
 ## Add a resource
 
-All entries live in `_data/resources.yml`. Add an item under any group with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own.
+The six ladder rungs live in `_data/ladder.yml`; every other book and article list lives in `_data/resources.yml`. Add an item under any group in `resources.yml` with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages.
 
 ## Run it locally
 
