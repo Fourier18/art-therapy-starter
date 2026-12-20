@@ -51,11 +51,11 @@
 - id: gentle
   nav: Gentle reads
   title: Gentle first reads
-  intro: Easy ways in.
+  intro: Two approachable places to start.
   items:
   - title: A Graphic Guide to Art Therapy
     by: Huxtable, Schmanke and Wolf Bordonaro
-    note: Key ideas and the career path, in pictures.
+    note: Core ideas and the path to becoming an art therapist, drawn as a graphic novel.
     url: https://us.jkp.com/products/a-graphic-guide-to-art-therapy
   - title: Art Therapy
     by: Dave Edwards, 2nd ed., 2014
@@ -93,7 +93,7 @@
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  intro: The ideas behind it.
+  intro: The ideas behind the practice.
   items:
   - title: Art Therapy Theories
     by: Susan Hogan, 2015
@@ -105,11 +105,11 @@
     url: https://www.routledge.com/9781138884557
   - title: Dynamically Oriented Art Therapy
     by: Margaret Naumburg, 1966
-    note: A founding, Freud-based approach.
+    note: A founding text, rooted in Freudian psychology.
     url: https://pep-web.org/search/document/PAQ.037.0141A
   - title: Art as Therapy
     by: Edith Kramer, 2000
-    note: Argues that making art is central.
+    note: Argues that making art, not talking about it, is the heart of the work.
     url: https://us.jkp.com/products/art-as-therapy
   - title: Existential Art Therapy
     by: Bruce Moon, 3rd ed., 2009

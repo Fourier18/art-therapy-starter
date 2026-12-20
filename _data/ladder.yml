@@ -1,7 +1,7 @@
 - n: 1
   title: A Graphic Guide to Art Therapy
   kind: Graphic guide
-  why: The whole field in one sitting, told through pictures and text.
+  why: A graphic-novel treatment of the whole field: core concepts, the main approaches and techniques, how assessment works, and what becoming an art therapist involves.
   links:
   - text: Find the book
     url: https://us.jkp.com/products/a-graphic-guide-to-art-therapy
@@ -9,7 +9,7 @@
 - n: 2
   title: Art Therapy
   kind: Case-based introduction
-  why: An accessible textbook that explains core ideas through real cases and session artwork.
+  why: A first textbook that teaches the core ideas through real cases and the artwork clients made in session.
   links:
   - text: Publisher page
     url: https://collegepublishing.sagepub.com/products/art-therapy-2-236811
@@ -17,7 +17,7 @@
 - n: 3
   title: Art Therapy and Substance Abuse
   kind: Addiction treatment
-  why: A clinician's handbook on art therapy for alcohol and drug addiction, with case vignettes.
+  why: A clinician's handbook on treating alcohol and drug addiction with art therapy, built around case studies.
   links:
   - text: Publisher page
     url: https://us.jkp.com/products/art-therapy-and-substance-abuse
@@ -25,7 +25,7 @@
 - n: 4
   title: Art Therapy in the Treatment of Addiction and Trauma
   kind: Addiction and trauma
-  why: How art therapy uncovers the triggers behind addiction and trauma, including work with incarcerated people and military personnel.
+  why: How art therapy gets at the triggers and root causes behind addiction and trauma, with chapters on work with incarcerated people and military personnel.
   links:
   - text: Publisher page
     url: https://us.jkp.com/products/art-therapy-in-the-treatment-of-addiction-and-trauma
@@ -33,7 +33,7 @@
 - n: 5
   title: Group Process Made Visible
   kind: Groups in treatment programs
-  why: Art as a second language in group therapy, with chapters on hospital and day treatment settings.
+  why: Treats art as a second language in group therapy, with chapters on hospital and day treatment settings.
   links:
   - text: Publisher page
     url: https://www.routledge.com/Group-Process-Made-Visible-The-Use-of-Art-in-Group-Therapy/Riley/p/book/9781138011892
@@ -41,7 +41,7 @@
 - n: 6
   title: Art therapy's engagement of brain networks for enduring recovery from addiction
   kind: Research article, free to read
-  why: A free, peer-reviewed paper on why art therapy may help recovery from addiction.
+  why: A free peer-reviewed paper on the brain networks involved in addiction recovery and why art therapy may engage them.
   links:
   - text: Read the article
     url: https://www.frontiersin.org/articles/10.3389/fpsyt.2024.1458063/full
