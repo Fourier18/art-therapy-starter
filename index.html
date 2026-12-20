@@ -4,7 +4,7 @@ layout: default
 <section class="hero" id="top">
   <div class="hero-text">
     <h1>Art therapy, one rung at a time</h1>
-    <p class="lede">A laid-back reading ladder for the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and leads gradually toward more specialized texts. Climb as far as you feel like, in whatever order you like.</p>
+    <p class="lede">A reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and builds, step by step, toward more specialized and technical texts.</p>
     <p class="made-for">Made for Seth, to dip into whenever.</p>
   </div>
   <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs. Six rungs, from a graphic guide up to specialist texts.">
@@ -31,7 +31,7 @@ layout: default
 
 <section id="ladder" class="block">
   <h2>The ladder</h2>
-  <p class="intro">Six rungs, from a graphic guide up to specialist texts. Start with whichever one looks interesting.</p>
+  <p class="intro">Six rungs, beginning with a graphic guide and building, step by step, toward more specialized and technical texts.</p>
   <ol class="ladder">
     {% for r in site.data.ladder %}
     <li class="rung" data-rung="{{ r.n }}" id="rung-{{ r.n }}">
