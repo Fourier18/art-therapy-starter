@@ -1,0 +1,139 @@
+- id: gentle
+  title: Gentle first reads
+  intro: Light, approachable books to get a feel for the field before anything heavy.
+  items:
+    - title: A Graphic Guide to Art Therapy
+      by: ""
+      note: Written in the style of a graphic novel. It introduces the key ideas, theory and practice through pictures and text, and explains what the job involves and how people become art therapists.
+      url: https://www.lighthousebookshop.com/book/9781787753518
+    - title: Art Therapy
+      by: Dave Edwards
+      note: A practising art therapist explains big ideas such as symbols, play, transference and interpretation, then shows how they work in real sessions. A university course leader called it possibly the best place to start.
+      url: https://visus-uk.sagepub.com/en-gb/afr/node/55650/www.sagepub.com
+    - title: Introduction to Art Therapy, Sources and Resources
+      by: Judith Aron Rubin
+      note: A landmark introduction. It makes clear how a trained art therapist differs from a teacher or artist who offers therapeutic activities. The newer edition comes with images and video clips.
+      url: https://routledge.com/9780415960939
+
+- id: handbooks
+  title: The big handbooks
+  intro: Longer books you can dip into by chapter. Either one gives a solid base in both theory and practice.
+  items:
+    - title: Handbook of Art Therapy
+      by: Caroline Case and Tessa Dalley
+      note: Often described as the standard introductory text. It covers what art therapists do, where they work, and how and why art and therapy combine. UK flavour.
+      url: https://www.taylorfrancis.com/books/9780415815802
+    - title: Handbook of Art Therapy
+      by: edited by Cathy Malchiodi
+      note: A complete overview that runs from history and the brain to materials, ethics, clinical approaches, and work with children and adults. Reviewers say it suits students and newcomers as well as experienced therapists.
+      url: https://www.guilford.com/books/Handbook-of-Art-Therapy/Cathy-Malchiodi/9781609189754
+    - title: Foundations of Art Therapy, Theory and Applications
+      by: Rastogi, Feldwisch, Pate and Scarce (editors)
+      note: The most recent of the group (2022). It blends psychology and neuroscience with cultural diversity, and every chapter ends with reflection questions and exercises you can try.
+      url: https://shop.elsevier.com/books/foundations-of-art-therapy/rastogi/978-0-12-824308-4
+
+- id: theory
+  title: Theory, the "why it works" books
+  intro: Art therapy borrows from several schools of psychology. These books lay the schools side by side.
+  items:
+    - title: Art Therapy Theories, A Critical Introduction
+      by: Susan Hogan
+      note: A neutral tour of the main approaches, including cognitive behavioural, Jungian, Freudian, Gestalt, person-centred, mindfulness, feminist and social-action art therapy. A good overview without much jargon, though it is light on hands-on technique.
+      url: https://www.taylorfrancis.com/books/9780415836340
+    - title: Approaches to Art Therapy
+      by: edited by Judith Aron Rubin
+      note: Different experts each explain one theoretical approach and show how it turns into technique, with case examples and many images of client artwork. Step two, after the starter books.
+      url: https://www.routledge.com/9781138884557
+
+- id: practice
+  title: Practice, how sessions actually look
+  intro: Books that stay close to the room, the clients and the art-making.
+  items:
+    - title: The Introductory Guide to Art Therapy
+      by: Susan Hogan and Annette Coulter
+      note: Written for trainees. It covers working with children, couples, families and offenders, plus supervision and how to use the space.
+      url: https://www.routledge.com/9780415682152
+    - title: Mindfulness-Based Art Therapy Activities
+      by: Jennie Powe Runde
+      note: A gentle, hands-on book of art activities paired with mindfulness, aimed at beginners who want to try things themselves.
+      url: https://bookauthority.org/books/beginner-art-therapy-books
+    - title: The Soul's Palette
+      by: Cathy Malchiodi
+      note: Practical exercises for anyone curious about the healing side of creativity, not only professionals.
+      url: https://www.blinkist.com/content/topics/art-therapy-en
+
+- id: watch
+  title: Watch
+  intro: Seeing a session helps more than reading about one.
+  items:
+    - title: Art Therapy Has Many Faces
+      by: Judith Aron Rubin
+      note: A short introductory film on how art therapy grew into a field, who founded it, and how it is used with children, families, older adults, couples and groups.
+      url: https://www.psychotherapy.net/product/art-therapy-has-many-faces/
+    - title: Arts Therapies video collection
+      by: Psychotherapy.net
+      note: Footage from sessions around the world over several decades, showing the variety of approaches.
+      url: https://www.psychotherapy.net/videos/approach/art-therapy
+
+- id: listen
+  title: Listen
+  intro: Podcasts by working art therapists. Good for walks and car rides.
+  items:
+    - title: Art Therapy Is
+      by: Jenn Seniuk
+      note: A Canadian art therapist asks people the old question, what is art therapy?
+      url: https://podcasts.apple.com/us/podcast/id1585798835
+    - title: Art Therapy Decoded
+      by: ""
+      note: Interviews with a variety of art therapists, aimed at sharing knowledge and building community.
+      url: https://podcasts.apple.com/podcast/id1489187199
+    - title: Art Therapy IRL
+      by: ""
+      note: About how art therapists practise today, including online work and anti-oppressive practice.
+      url: https://podcasts.apple.com/vg/podcast/art-therapy-irl/id1577537950
+    - title: More art therapy podcasts
+      by: Feedspot
+      note: A running list of shows if you want to browse.
+      url: https://podcast.feedspot.com/art_therapy_podcasts
+
+- id: sites
+  title: Websites and reading lists
+  intro: Trustworthy places to keep exploring.
+  items:
+    - title: American Art Therapy Association
+      by: ""
+      note: The main US professional body. It explains what art therapy is and how to find an art therapist, and it covers education, research and member-written books.
+      url: https://arttherapy.org/
+    - title: Reading recommendations
+      by: IEATA
+      note: A reading list from the International Expressive Arts Therapy Association that includes the visual arts therapy classics.
+      url: https://www.ieata.org/educational-resources/reading-recommendations/
+    - title: Suggested reading list
+      by: Naropa University
+      note: Includes journals plus titles such as Art as Medicine (Shaun McNiff) and Understanding Children's Drawings (Cathy Malchiodi).
+      url: https://www.naropa.edu/?p=73188
+    - title: Beginner art therapy books, expert picks
+      by: BookAuthority
+      note: A short list of beginner titles with endorsements from leaders of the American and British art therapy associations.
+      url: https://bookauthority.org/books/beginner-art-therapy-books
+    - title: Art Therapy Reading List shelf
+      by: Goodreads
+      note: A community shelf for browsing more titles, including books on children, schools and trauma.
+      url: https://www.goodreads.com/shelf/show/art-therapy-reading-list
+    - title: Understanding Art Therapy vs Art as Therapy
+      by: Art Therapy Resources
+      note: An article on a distinction every beginner runs into.
+      url: https://arttherapyresources.com.au/art-as-therapy/
+
+- id: journals
+  title: Journals
+  intro: For later, once the basics feel comfortable.
+  items:
+    - title: Art Therapy, Journal of the American Art Therapy Association
+      by: ""
+      note: The main US journal of the field.
+      url: https://arttherapy.org/
+    - title: The Arts in Psychotherapy
+      by: ""
+      note: A journal on the creative arts therapies in general, art therapy included.
+      url: https://www.naropa.edu/?p=73188

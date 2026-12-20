@@ -1,0 +1,66 @@
+---
+layout: default
+---
+<p class="for">For Seth</p>
+<h1>Art therapy, a starter guide</h1>
+<p class="lede">A short, friendly map of the best places to begin learning the basics: what art therapy is, why it works, and what it looks like in practice.</p>
+
+<nav class="jump" aria-label="Sections">
+  <a href="#what">What is it?</a>
+  <a href="#path">Where to begin</a>
+  {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.title | split: "," | first }}</a>{% endfor %}
+  <a href="#words">Words</a>
+</nav>
+
+<section id="what">
+  <h2>What is art therapy?</h2>
+  <p>Art therapy is a mental health profession. The American Art Therapy Association describes it as using active art-making, the creative process, and applied psychological theory, inside a therapeutic relationship, to improve the lives of individuals, families and communities.</p>
+  <p>You do not need to be good at art. The point is not a beautiful picture; it is what making it helps a person notice, express and work through.</p>
+  <p class="note">One distinction shows up in nearly every beginner book: <strong>art therapy</strong> is done by a trained clinician (in the US, art therapists hold a master's degree or higher), while <strong>art as therapy</strong> is the everyday healing feeling many people get from drawing, painting or crafting on their own. Both are valuable. They are just not the same thing.</p>
+</section>
+
+<section id="path">
+  <h2>Where to begin</h2>
+  <p class="intro">If you only follow one route, follow this one.</p>
+  <ol class="path">
+    <li><strong>Get the lay of the land.</strong> Watch <em>Art Therapy Has Many Faces</em> or listen to an episode of a podcast below.</li>
+    <li><strong>Read one gentle book.</strong> Pick one from "Gentle first reads". Edwards or the graphic guide are the easiest on-ramps.</li>
+    <li><strong>Move to a handbook.</strong> Read the opening chapters of Case and Dalley, or Malchiodi, for history, settings and approaches.</li>
+    <li><strong>Pick a theory that grabs you.</strong> Use Hogan's overview to find which approach interests you most, then follow it up in Rubin's <em>Approaches</em>.</li>
+    <li><strong>Make something.</strong> Try one activity from the practice books. Art therapy is learned partly by doing.</li>
+  </ol>
+</section>
+
+{% for g in site.data.resources %}
+<section id="{{ g.id }}">
+  <h2>{{ g.title }}</h2>
+  <p class="intro">{{ g.intro }}</p>
+  <ul class="items">
+    {% for i in g.items %}
+    <li>
+      <span class="name"><a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a></span>{% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
+      <p>{{ i.note }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<section id="words">
+  <h2>Words you will meet</h2>
+  <p class="intro">A pocket glossary for the first few chapters.</p>
+  <dl class="words">
+    <dt>Psychoanalytic and Jungian</dt>
+    <dd>Approaches that treat artwork as a window into unconscious feelings and symbols.</dd>
+    <dt>Humanistic or person-centred</dt>
+    <dd>Approaches that trust the person's own capacity to grow, with the therapist as a supportive guide.</dd>
+    <dt>Cognitive behavioural (CBT)</dt>
+    <dd>Approaches focused on the links between thoughts, feelings and behaviour, using art to explore and change patterns.</dd>
+    <dt>Mindfulness-based</dt>
+    <dd>Art-making used to stay present and calm, often as a way to manage stress and emotions.</dd>
+    <dt>Expressive arts therapy</dt>
+    <dd>The wider family that mixes art with music, movement, writing and drama.</dd>
+    <dt>Art-based assessment</dt>
+    <dd>Using drawings or art tasks to help understand a person's situation, always alongside other information.</dd>
+  </dl>
+</section>

@@ -1,0 +1,10 @@
+title: Art Therapy, a Starter Guide
+description: A small, friendly reading and listening list for anyone starting out with the basics of art therapy.
+url: "https://fourier18.github.io"
+baseurl: "/art-therapy-starter"
+lang: en
+exclude:
+  - README.md
+  - DEVLOG.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <script>
+    try {
+      var t = localStorage.getItem("at-theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="{{ '/' | relative_url }}">Art Therapy · Starter Guide</a>
+    <label class="theme">
+      <span class="sr">Colour theme</span>
+      <select id="theme-picker" aria-label="Colour theme">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="forest">Forest Green</option>
+        <option value="azure">Azure Night</option>
+        <option value="plum">Plum Midnight</option>
+      </select>
+    </label>
+  </header>
+
+  <main>
+    {{ content }}
+  </main>
+
+  <footer>
+    <p>Links go to publishers, associations and library guides. Descriptions are short summaries in plain words; follow the links for the full details.</p>
+  </footer>
+
+  <script src="{{ '/assets/theme.js' | relative_url }}"></script>
+</body>
+</html>
