@@ -2,12 +2,13 @@
 layout: default
 ---
 <p class="for">For Seth</p>
-<h1>Art therapy, a starter guide</h1>
-<p class="lede">A short, friendly map of the best places to begin learning the basics: what art therapy is, why it works, and what it looks like in practice.</p>
+<h1>Art therapy, one rung at a time</h1>
+<p class="lede">A friendly reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It starts with a comic and climbs, gently, toward real scholarship.</p>
 
 <nav class="jump" aria-label="Sections">
   <a href="#what">What is it?</a>
-  <a href="#path">Where to begin</a>
+  <a href="#ladder">The ladder</a>
+  <a href="#sidepaths">Side paths</a>
   {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.title | split: "," | first }}</a>{% endfor %}
   <a href="#words">Words</a>
 </nav>
@@ -19,16 +20,59 @@ layout: default
   <p class="note">One distinction shows up in nearly every beginner book: <strong>art therapy</strong> is done by a trained clinician (in the US, art therapists hold a master's degree or higher), while <strong>art as therapy</strong> is the everyday healing feeling many people get from drawing, painting or crafting on their own. Both are valuable. They are just not the same thing.</p>
 </section>
 
-<section id="path">
-  <h2>Where to begin</h2>
-  <p class="intro">If you only follow one route, follow this one.</p>
+<section id="ladder">
+  <h2>The ladder: where to start and what comes next</h2>
+  <p class="intro">Six rungs, from a comic to scholarship. Stay on a rung as long as you like. Move up when the current book starts to feel easy.</p>
   <ol class="path">
-    <li><strong>Get the lay of the land.</strong> Watch <em>Art Therapy Has Many Faces</em> or listen to an episode of a podcast below.</li>
-    <li><strong>Read one gentle book.</strong> Pick one from "Gentle first reads". Edwards or the graphic guide are the easiest on-ramps.</li>
-    <li><strong>Move to a handbook.</strong> Read the opening chapters of Case and Dalley, or Malchiodi, for history, settings and approaches.</li>
-    <li><strong>Pick a theory that grabs you.</strong> Use Hogan's overview to find which approach interests you most, then follow it up in Rubin's <em>Approaches</em>.</li>
-    <li><strong>Make something.</strong> Try one activity from the practice books. Art therapy is learned partly by doing.</li>
+    <li>
+      <span class="tag">Rung 1 · Picture book</span><br>
+      <strong>A Graphic Guide to Art Therapy.</strong> A comic-style guide to the key ideas, how sessions work, and how people become art therapists. Start here to get the whole map in one sitting.
+    </li>
+    <li>
+      <span class="tag">Rung 2 · First prose book</span><br>
+      <strong>Dave Edwards, <em>Art Therapy</em>.</strong> A popular introduction that brings theory to life through case material and examples of real artwork made in sessions. It explains symbolism, play, transference and interpretation in plain language, and it reads more like stories than a textbook.
+    </li>
+    <li>
+      <span class="tag">Rung 3 · Real scholarship, clearly written</span><br>
+      <strong>Judith Rubin, <em>Introduction to Art Therapy: Sources and Resources</em>.</strong> More academic, but reviewers praise its straightforward, lucid style. This is where the history of the field appears, and the difference between art therapy and merely "therapeutic" art.
+    </li>
+    <li>
+      <span class="tag">Rung 4 · Reference</span><br>
+      <strong>A handbook: Case and Dalley, or Malchiodi.</strong> Do not read these cover to cover. Pick a chapter that interests you (history, the brain, materials, working with children) and follow your curiosity.
+    </li>
+    <li>
+      <span class="tag">Rung 5 · Ideas that argue</span><br>
+      <strong>Susan Hogan, <em>Art Therapy Theories</em>.</strong> The first book that compares schools of thought side by side: Jungian, Freudian, Gestalt, person-centred, cognitive behavioural, mindfulness, feminist and social-action approaches. Expect to underline things and disagree.
+    </li>
+    <li>
+      <span class="tag">Rung 6 · Dense</span><br>
+      <strong>Rubin's <em>Approaches to Art Therapy</em>, or <em>Foundations of Art Therapy</em>.</strong> Many contributing authors, academic density, and plenty of case examples. Read these once rungs 1 to 5 feel comfortable.
+    </li>
   </ol>
+  <p class="note"><strong>Reading tip for a lover of fiction.</strong> Case studies in these books are small true stories: a person, a problem, a turning point. Read them the way you read a novel. Ask what the person was feeling, what the picture shows, and what the therapist noticed. That habit is most of the skill.</p>
+</section>
+
+<section id="sidepaths">
+  <h2>Side paths</h2>
+  <p class="intro">Detours between rungs. None are required, and all are good for keeping things fresh.</p>
+  <ul class="items">
+    <li>
+      <span class="name"><a href="https://www.blinkist.com/content/topics/art-therapy-en" target="_blank" rel="noopener">The Soul's Palette</a></span><span class="by">Cathy Malchiodi</span>
+      <p>Written for general readers, with practical exercises. A good companion around rungs 2 and 3.</p>
+    </li>
+    <li>
+      <span class="name"><a href="https://www.naropa.edu/?p=73188" target="_blank" rel="noopener">Art as Medicine</a></span><span class="by">Shaun McNiff</span>
+      <p>On Naropa's reading list. A more reflective, essay-style book about art as healing, which may suit a reader of literature better than the clinical handbooks.</p>
+    </li>
+    <li>
+      <span class="name"><a href="https://bookauthority.org/books/beginner-art-therapy-books" target="_blank" rel="noopener">Mindfulness-Based Art Therapy Activities</a></span><span class="by">Jennie Powe Runde</span>
+      <p>A hands-on book of art activities for beginners. Between rungs 2 and 4, make art alongside the reading. Art therapy is learned partly by doing.</p>
+    </li>
+    <li>
+      <span class="name"><a href="https://www.psychotherapy.net/product/art-therapy-has-many-faces/" target="_blank" rel="noopener">Art Therapy Has Many Faces</a></span><span class="by">Judith Rubin, film</span>
+      <p>When the reading gets heavy, watch a short film or listen to a podcast from the "Watch" and "Listen" sections below.</p>
+    </li>
+  </ul>
 </section>
 
 {% for g in site.data.resources %}
