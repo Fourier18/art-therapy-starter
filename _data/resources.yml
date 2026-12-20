@@ -1,16 +1,9 @@
 - id: recovery
   nav: Addiction recovery
-  title: Treatment centers and addiction recovery
-  intro: Art therapy in treatment programs and addiction recovery.
+  title: Continue into addiction recovery
+  when: After rung 4
+  intro: The last two rungs move into addiction treatment. These pick up from there, with group work in treatment programs, the brain science, and a survey of how common art therapy is in those programs.
   items:
-  - title: Art Therapy and Substance Abuse
-    by: Libby Schmanke, 2017
-    note: Handbook for art therapists working with clients who have addictions.
-    url: https://us.jkp.com/products/art-therapy-and-substance-abuse
-  - title: Art Therapy in the Treatment of Addiction and Trauma
-    by: edited by Patricia Quinn, 2020
-    note: Triggers, root causes, and special populations.
-    url: https://us.jkp.com/products/art-therapy-in-the-treatment-of-addiction-and-trauma
   - title: Group Process Made Visible
     by: Shirley Riley, 2001
     note: Art in group therapy, including day treatment programs.
@@ -23,48 +16,11 @@
     by: Journal of Addictions Nursing, 2014, free abstract
     note: 'A survey: 36.8% of programs offered art therapy.'
     url: https://pubmed.ncbi.nlm.nih.gov/25514689/
-- id: sidepaths
-  nav: Side paths
-  title: Side paths
-  intro: Related books outside the main ladder.
-  items:
-  - title: The Soul's Palette
-    by: Cathy Malchiodi, 2002
-    note: Exercises for general readers.
-    url: https://penguinrandomhouse.com/books/106456/the-souls-palette-by-cathy-a-malchiodi
-  - title: Art as Medicine
-    by: Shaun McNiff, 1992
-    note: Art-making as a healing practice.
-    url: https://www.penguinrandomhouse.com/books/112500/art-as-medicine-by-shaun-mcniff/
-  - title: Mindfulness-Based Art Therapy Activities
-    by: Jennie Powe Runde, 2023
-    note: Mindfulness-centered art exercises aimed at focus, awareness and self-compassion.
-    url: https://www.barnesandnoble.com/w/mindfulness-based-art-therapy-activities-jennie-powe-runde-mft-reat/1142657053
-  - title: Art Is a Way of Knowing
-    by: Pat B. Allen, 1995
-    note: Using art for self-knowledge, by an art therapist.
-    url: https://www.shambhala.com/art-is-a-way-of-knowing-129.html
-  - title: The Art Therapy Sourcebook
-    by: Cathy Malchiodi, 2nd ed., 2006
-    note: Step-by-step exercises and how to read the results.
-    url: https://mhprofessional.com/art-therapy-sourcebook-9780071468275-usa
-- id: gentle
-  nav: First reads
-  title: First reads
-  intro: Two accessible entry points into the field.
-  items:
-  - title: A Graphic Guide to Art Therapy
-    by: Huxtable, Schmanke and Wolf Bordonaro
-    note: Core ideas and the path to becoming an art therapist, drawn as a graphic novel.
-    url: https://us.jkp.com/products/a-graphic-guide-to-art-therapy
-  - title: Art Therapy
-    by: Dave Edwards, 2nd ed., 2014
-    note: Symbols, play and transference, shown in real sessions.
-    url: https://collegepublishing.sagepub.com/products/art-therapy-2-236811
 - id: handbooks
   nav: Handbooks
-  title: Handbooks and textbooks
-  intro: Reference books and textbooks.
+  title: Reference handbooks
+  when: Whenever you want the full picture
+  intro: Books to dip into by chapter when rung 2 leaves you wanting more on the history of the field, how it is practiced, and how art therapists are trained.
   items:
   - title: 'Introduction to Art Therapy: Sources and Resources'
     by: Judith Rubin, 2nd ed., 2010
@@ -93,7 +49,8 @@
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  intro: The ideas behind the practice.
+  when: Once the basics feel familiar
+  intro: The ideas behind the methods on the ladder, with the main schools of thought and why each holds that making art helps.
   items:
   - title: Art Therapy Theories
     by: Susan Hogan, 2015
@@ -115,3 +72,29 @@
     by: Bruce Moon, 3rd ed., 2009
     note: Art therapy and existential questions.
     url: https://bookstore.uu.edu/ebook/9780398085575
+- id: sidepaths
+  nav: Make art yourself
+  title: Make art yourself
+  when: Any time, off the ladder
+  intro: These sit beside the ladder rather than on it. They are about making art for your own sake, written by art therapists, and can be read in any order.
+  items:
+  - title: The Soul's Palette
+    by: Cathy Malchiodi, 2002
+    note: Exercises for general readers.
+    url: https://penguinrandomhouse.com/books/106456/the-souls-palette-by-cathy-a-malchiodi
+  - title: Art as Medicine
+    by: Shaun McNiff, 1992
+    note: Art-making as a healing practice.
+    url: https://www.penguinrandomhouse.com/books/112500/art-as-medicine-by-shaun-mcniff/
+  - title: Mindfulness-Based Art Therapy Activities
+    by: Jennie Powe Runde, 2023
+    note: Mindfulness-centered art exercises aimed at focus, awareness and self-compassion.
+    url: https://www.barnesandnoble.com/w/mindfulness-based-art-therapy-activities-jennie-powe-runde-mft-reat/1142657053
+  - title: Art Is a Way of Knowing
+    by: Pat B. Allen, 1995
+    note: Using art for self-knowledge, by an art therapist.
+    url: https://www.shambhala.com/art-is-a-way-of-knowing-129.html
+  - title: The Art Therapy Sourcebook
+    by: Cathy Malchiodi, 2nd ed., 2006
+    note: Step-by-step exercises and how to read the results.
+    url: https://mhprofessional.com/art-therapy-sourcebook-9780071468275-usa

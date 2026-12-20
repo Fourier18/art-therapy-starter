@@ -105,11 +105,35 @@ h1 {
 /* the ladder breaks out of the top of its frame */
 .hero-ladder {
   position: absolute; left: 50%; bottom: 1.2rem; transform: translateX(-50%);
-  height: calc(100% + 2rem); width: auto; overflow: visible;
+  height: calc(100% + .1rem); width: auto; overflow: visible;
 }
 .hero-ladder .rail { stroke: var(--ink); stroke-width: 5; stroke-linecap: square; }
 .hero-ladder .rg { fill: var(--surface); stroke: var(--ink); stroke-width: 3.5; }
-.hero-ladder .rg[data-rung="6"] { fill: var(--accent); }
+.hero-ladder .rg.top { fill: var(--accent); }
+
+
+/* ---------- Route map ---------- */
+.guide { margin: 3.2rem 0 0; }
+.guide-title {
+  display: inline-block; margin: 0 0 .9rem; padding: .4rem .9rem; background: var(--ink); color: var(--bg);
+  font-family: var(--display); font-weight: 700; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase;
+}
+.guide-text { margin: 0 0 1.1rem; max-width: 42rem; font-size: 1.18rem; }
+.route { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: 1fr; }
+.route a {
+  display: flex; flex-direction: column; gap: .25rem; height: 100%; padding: .85rem 1rem 1rem;
+  background: var(--surface); color: var(--ink); text-decoration: none;
+  border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--edge);
+}
+.route strong { font-family: var(--display); font-weight: 800; font-size: 1.08rem; line-height: 1.12; letter-spacing: -.015em; }
+.route span { font-family: var(--display); font-weight: 500; font-size: .74rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+.route .start a { background: var(--accent); color: var(--on-accent); }
+.route .start span { color: color-mix(in srgb, var(--on-accent) 85%, transparent); }
+.route a:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--edge); }
+.intro .when {
+  display: inline-block; margin-right: .3rem; padding: .05rem .5rem; background: var(--accent); color: var(--on-accent);
+  font-family: var(--display); font-weight: 700; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+}
 
 /* ---------- Chapters ---------- */
 .block { margin: 4.5rem 0 0; scroll-margin-top: 8rem; }
@@ -125,7 +149,7 @@ h2 {
 .intro { color: var(--muted); margin: 0 0 1.4rem; max-width: 38rem; }
 .chapter + .page { margin-top: 1.4rem; }
 
-/* ---------- The ladder: six panels on a comic page ---------- */
+/* ---------- The ladder: four panels on a comic page ---------- */
 .page { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: 1fr; }
 .rung { display: flex; }
 .panel {
@@ -169,12 +193,11 @@ h3 {
 /* variety across the page: a wide establishing panel, an offset pair, a crossing pair, a closing panel */
 .r1 .panel { background: var(--tint); }
 .r1 h3 { max-width: 30ch; }
-.r4 .panel { background: var(--tint); }
-.r6 .panel { background: var(--ink); color: var(--bg); border-color: var(--ink); box-shadow: 6px 6px 0 var(--accent); }
-.r6 .by { color: color-mix(in srgb, var(--bg) 72%, transparent); }
-.r6 .bignum { -webkit-text-stroke-color: var(--accent); opacity: 1; }
-.r6 .links a { background: var(--bg); color: var(--ink); border-color: var(--bg); box-shadow: 3px 3px 0 var(--accent); }
-.r6 .kind { border-color: var(--bg); }
+.r4 .panel { background: var(--ink); color: var(--bg); border-color: var(--ink); box-shadow: 6px 6px 0 var(--accent); }
+.r4 .by { color: color-mix(in srgb, var(--bg) 72%, transparent); }
+.r4 .bignum { -webkit-text-stroke-color: var(--accent); opacity: 1; }
+.r4 .links a { background: var(--bg); color: var(--ink); border-color: var(--bg); box-shadow: 3px 3px 0 var(--accent); }
+.r4 .kind { border-color: var(--bg); }
 
 /* ---------- Resource panels ---------- */
 .items { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: 1fr; }
@@ -207,21 +230,20 @@ h3 {
   .folio { margin: -3.2rem 0 2.2rem -2.6rem; }
   .ladder-art { min-height: 22rem; }
 
+  .route { grid-template-columns: repeat(5, 1fr); }
   .page { grid-template-columns: repeat(12, 1fr); }
   .r1 { grid-column: 1 / -1; }
   .r2 { grid-column: 1 / span 7; }
   .r3 { grid-column: 8 / -1; }
-  .r4 { grid-column: 1 / span 5; }
-  .r5 { grid-column: 6 / -1; }
-  .r6 { grid-column: 1 / -1; }
+  .r4 { grid-column: 1 / -1; }
   .r1 .why { font-size: 1.22rem; max-width: 40rem; }
   .r1 h3 { font-size: clamp(2rem, 3.6vw, 3rem); }
-  .r6 h3 { font-size: clamp(1.7rem, 3vw, 2.5rem); max-width: 30ch; }
-  .r1 .panel, .r6 .panel { padding-right: 12rem; }
-  .rung:not(.r1):not(.r6) .panel { padding-right: 7rem; }
-  .rung:not(.r1):not(.r6) .links { margin-right: -5.6rem; }
+  .r4 h3 { font-size: clamp(1.7rem, 3vw, 2.5rem); max-width: 30ch; }
+  .r1 .panel, .r4 .panel { padding-right: 12rem; }
+  .rung:not(.r1):not(.r4) .panel { padding-right: 7rem; }
+  .rung:not(.r1):not(.r4) .links { margin-right: -5.6rem; }
   .bignum { font-size: 13rem; right: .6rem; top: -1.6rem; }
-  .r1 .bignum, .r6 .bignum { font-size: 17rem; right: 1.5rem; top: -2.8rem; }
+  .r1 .bignum, .r4 .bignum { font-size: 17rem; right: 1.5rem; top: -2.8rem; }
 
   .items { grid-template-columns: repeat(12, 1fr); }
   .items li:nth-child(5n+1) { grid-column: span 7; }
@@ -248,7 +270,7 @@ h3 {
   .lede { font-size: 1.12rem; }
   .bignum { font-size: 6.4rem; right: .2rem; top: -.5rem; }
   .panel { box-shadow: 4px 4px 0 var(--edge); }
-  .r6 .panel { box-shadow: 4px 4px 0 var(--accent); }
+  .r4 .panel { box-shadow: 4px 4px 0 var(--accent); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
