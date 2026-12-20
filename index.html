@@ -1,88 +1,73 @@
 ---
 layout: default
 ---
-<p class="for">For Seth</p>
-<h1>Art therapy, one rung at a time</h1>
-<p class="lede">A friendly reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It starts with a comic and climbs, gently, toward real scholarship.</p>
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1>Art therapy, one rung at a time</h1>
+    <p class="lede">A reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and builds, step by step, toward more specialized and technical texts.</p>
+    <p class="progress-line"><span id="progress-count">0 of 6 rungs climbed</span></p>
+  </div>
+  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs. Rungs fill in as you mark them climbed.">
+    <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
+    <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
+    <rect class="rg" data-rung="6" x="28" y="22" width="64" height="16" rx="3"/>
+    <rect class="rg" data-rung="5" x="28" y="56" width="64" height="16" rx="3"/>
+    <rect class="rg" data-rung="4" x="28" y="90" width="64" height="16" rx="3"/>
+    <rect class="rg" data-rung="3" x="28" y="124" width="64" height="16" rx="3"/>
+    <rect class="rg" data-rung="2" x="28" y="158" width="64" height="16" rx="3"/>
+    <rect class="rg" data-rung="1" x="28" y="192" width="64" height="16" rx="3"/>
+  </svg>
+</section>
 
-<nav class="jump" aria-label="Sections">
+<nav class="jump" id="jump" aria-label="Sections">
   <a href="#what">What is it?</a>
   <a href="#ladder">The ladder</a>
-  <a href="#sidepaths">Side paths</a>
-  {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.title | split: "," | first }}</a>{% endfor %}
+  {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.nav }}</a>{% endfor %}
   <a href="#words">Words</a>
 </nav>
 
-<section id="what">
+<section id="what" class="block">
   <h2>What is art therapy?</h2>
   <p>Art therapy is a mental health profession. The American Art Therapy Association describes it as using active art-making, the creative process, and applied psychological theory, inside a therapeutic relationship, to improve the lives of individuals, families and communities.</p>
-  <p>You do not need to be good at art. The point is not a beautiful picture; it is what making it helps a person notice, express and work through.</p>
-  <p class="note">One distinction shows up in nearly every beginner book: <strong>art therapy</strong> is done by a trained clinician (in the US, art therapists hold a master's degree or higher), while <strong>art as therapy</strong> is the everyday healing feeling many people get from drawing, painting or crafting on their own. Both are valuable. They are just not the same thing.</p>
+  <p>You do not need to be good at art. The point is not a beautiful picture. It is what making one helps a person notice, express and work through.</p>
+  <p class="note">One distinction shows up in nearly every beginner book. <strong>Art therapy</strong> is done by a trained clinician (in the US, art therapists hold a master's degree or higher). <strong>Art as therapy</strong> is the everyday healing many people find in drawing, painting or crafting on their own. Both matter. They are just not the same thing.</p>
 </section>
 
-<section id="ladder">
-  <h2>The ladder: where to start and what comes next</h2>
-  <p class="intro">Six rungs, from a comic to scholarship. Stay on a rung as long as you like. Move up when the current book starts to feel easy.</p>
-  <ol class="path">
-    <li>
-      <span class="tag">Rung 1 · Picture book</span><br>
-      <strong>A Graphic Guide to Art Therapy.</strong> A comic-style guide to the key ideas, how sessions work, and how people become art therapists. Start here to get the whole map in one sitting.
+<section id="ladder" class="block">
+  <h2>The ladder</h2>
+  <p class="intro">Six rungs. Stay on one as long as you like, and move up when the book in your hands starts to feel easy. Tap "I've climbed this" to mark a rung and fill in the ladder at the top. Your progress is saved in this browser.</p>
+  <ol class="ladder">
+    {% for r in site.data.ladder %}
+    <li class="rung" data-rung="{{ r.n }}" id="rung-{{ r.n }}">
+      <article class="panel">
+        <div class="panel-head">
+          <span class="num" aria-hidden="true">{{ r.n }}</span>
+          <div>
+            <h3>{{ r.title }}</h3>
+            <p class="kind">{{ r.kind }}</p>
+          </div>
+        </div>
+        <p>{{ r.why }}</p>
+        <p class="next">{{ r.next }}</p>
+        <div class="panel-foot">
+          <span class="links">{% for l in r.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.text }}</a>{% endfor %}</span>
+          <button type="button" class="climb" aria-pressed="false" data-rung="{{ r.n }}">I've climbed this</button>
+        </div>
+      </article>
     </li>
-    <li>
-      <span class="tag">Rung 2 · First prose book</span><br>
-      <strong>Dave Edwards, <em>Art Therapy</em>.</strong> A popular introduction that brings theory to life through case material and examples of real artwork made in sessions. It explains symbolism, play, transference and interpretation in plain language, and it reads more like stories than a textbook.
-    </li>
-    <li>
-      <span class="tag">Rung 3 · Real scholarship, clearly written</span><br>
-      <strong>Judith Rubin, <em>Introduction to Art Therapy: Sources and Resources</em>.</strong> More academic, but reviewers praise its straightforward, lucid style. This is where the history of the field appears, and the difference between art therapy and merely "therapeutic" art.
-    </li>
-    <li>
-      <span class="tag">Rung 4 · Reference</span><br>
-      <strong>A handbook: Case and Dalley, or Malchiodi.</strong> Do not read these cover to cover. Pick a chapter that interests you (history, the brain, materials, working with children) and follow your curiosity.
-    </li>
-    <li>
-      <span class="tag">Rung 5 · Ideas that argue</span><br>
-      <strong>Susan Hogan, <em>Art Therapy Theories</em>.</strong> The first book that compares schools of thought side by side: Jungian, Freudian, Gestalt, person-centred, cognitive behavioural, mindfulness, feminist and social-action approaches. Expect to underline things and disagree.
-    </li>
-    <li>
-      <span class="tag">Rung 6 · Dense</span><br>
-      <strong>Rubin's <em>Approaches to Art Therapy</em>, or <em>Foundations of Art Therapy</em>.</strong> Many contributing authors, academic density, and plenty of case examples. Read these once rungs 1 to 5 feel comfortable.
-    </li>
+    {% endfor %}
   </ol>
   <p class="note"><strong>Reading tip for a lover of fiction.</strong> Case studies in these books are small true stories: a person, a problem, a turning point. Read them the way you read a novel. Ask what the person was feeling, what the picture shows, and what the therapist noticed. That habit is most of the skill.</p>
 </section>
 
-<section id="sidepaths">
-  <h2>Side paths</h2>
-  <p class="intro">Detours between rungs. None are required, and all are good for keeping things fresh.</p>
-  <ul class="items">
-    <li>
-      <span class="name"><a href="https://www.blinkist.com/content/topics/art-therapy-en" target="_blank" rel="noopener">The Soul's Palette</a></span><span class="by">Cathy Malchiodi</span>
-      <p>Written for general readers, with practical exercises. A good companion around rungs 2 and 3.</p>
-    </li>
-    <li>
-      <span class="name"><a href="https://www.naropa.edu/?p=73188" target="_blank" rel="noopener">Art as Medicine</a></span><span class="by">Shaun McNiff</span>
-      <p>On Naropa's reading list. A more reflective, essay-style book about art as healing, which may suit a reader of literature better than the clinical handbooks.</p>
-    </li>
-    <li>
-      <span class="name"><a href="https://bookauthority.org/books/beginner-art-therapy-books" target="_blank" rel="noopener">Mindfulness-Based Art Therapy Activities</a></span><span class="by">Jennie Powe Runde</span>
-      <p>A hands-on book of art activities for beginners. Between rungs 2 and 4, make art alongside the reading. Art therapy is learned partly by doing.</p>
-    </li>
-    <li>
-      <span class="name"><a href="https://www.psychotherapy.net/product/art-therapy-has-many-faces/" target="_blank" rel="noopener">Art Therapy Has Many Faces</a></span><span class="by">Judith Rubin, film</span>
-      <p>When the reading gets heavy, watch a short film or listen to a podcast from the "Watch" and "Listen" sections below.</p>
-    </li>
-  </ul>
-</section>
-
 {% for g in site.data.resources %}
-<section id="{{ g.id }}">
+<section id="{{ g.id }}" class="block">
   <h2>{{ g.title }}</h2>
   <p class="intro">{{ g.intro }}</p>
   <ul class="items">
     {% for i in g.items %}
     <li>
-      <span class="name"><a href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a></span>{% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
+      <a class="name" href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>{% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
       <p>{{ i.note }}</p>
     </li>
     {% endfor %}
@@ -90,14 +75,14 @@ layout: default
 </section>
 {% endfor %}
 
-<section id="words">
+<section id="words" class="block">
   <h2>Words you will meet</h2>
   <p class="intro">A pocket glossary for the first few chapters.</p>
   <dl class="words">
     <dt>Psychoanalytic and Jungian</dt>
     <dd>Approaches that treat artwork as a window into unconscious feelings and symbols.</dd>
     <dt>Humanistic or person-centred</dt>
-    <dd>Approaches that trust the person's own capacity to grow, with the therapist as a supportive guide.</dd>
+    <dd>Approaches that trust a person's own capacity to grow, with the therapist as a supportive guide.</dd>
     <dt>Cognitive behavioural (CBT)</dt>
     <dd>Approaches focused on the links between thoughts, feelings and behaviour, using art to explore and change patterns.</dd>
     <dt>Mindfulness-based</dt>

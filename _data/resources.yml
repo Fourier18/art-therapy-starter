@@ -1,4 +1,23 @@
+- id: sidepaths
+  nav: Side paths
+  title: Side paths
+  intro: Detours between rungs. None are required, and all of them keep the climb fresh.
+  items:
+    - title: The Soul's Palette
+      by: Cathy Malchiodi
+      note: Written for general readers, with practical exercises. A good companion around rungs 2 and 3.
+      url: https://www.blinkist.com/content/topics/art-therapy-en
+    - title: Art as Medicine
+      by: Shaun McNiff
+      note: On Naropa's reading list. A reflective, essay-style book about art as healing, which may suit a reader of literature better than the clinical handbooks.
+      url: https://www.naropa.edu/?p=73188
+    - title: Mindfulness-Based Art Therapy Activities
+      by: Jennie Powe Runde
+      note: A hands-on book of art activities for beginners. Between rungs 2 and 4, make art alongside the reading. Art therapy is learned partly by doing.
+      url: https://bookauthority.org/books/beginner-art-therapy-books
+
 - id: gentle
+  nav: Gentle reads
   title: Gentle first reads
   intro: Light, approachable books to get a feel for the field before anything heavy.
   items:
@@ -16,6 +35,7 @@
       url: https://routledge.com/9780415960939
 
 - id: handbooks
+  nav: Handbooks
   title: The big handbooks
   intro: Longer books you can dip into by chapter. Either one gives a solid base in both theory and practice.
   items:
@@ -33,6 +53,7 @@
       url: https://shop.elsevier.com/books/foundations-of-art-therapy/rastogi/978-0-12-824308-4
 
 - id: theory
+  nav: Theory
   title: Theory, the "why it works" books
   intro: Art therapy borrows from several schools of psychology. These books lay the schools side by side.
   items:
@@ -46,6 +67,7 @@
       url: https://www.routledge.com/9781138884557
 
 - id: practice
+  nav: Practice
   title: Practice, how sessions actually look
   intro: Books that stay close to the room, the clients and the art-making.
   items:
@@ -63,6 +85,7 @@
       url: https://www.blinkist.com/content/topics/art-therapy-en
 
 - id: watch
+  nav: Watch
   title: Watch
   intro: Seeing a session helps more than reading about one.
   items:
@@ -76,6 +99,7 @@
       url: https://www.psychotherapy.net/videos/approach/art-therapy
 
 - id: listen
+  nav: Listen
   title: Listen
   intro: Podcasts by working art therapists. Good for walks and car rides.
   items:
@@ -97,6 +121,7 @@
       url: https://podcast.feedspot.com/art_therapy_podcasts
 
 - id: sites
+  nav: Websites
   title: Websites and reading lists
   intro: Trustworthy places to keep exploring.
   items:
@@ -126,6 +151,7 @@
       url: https://arttherapyresources.com.au/art-as-therapy/
 
 - id: journals
+  nav: Journals
   title: Journals
   intro: For later, once the basics feel comfortable.
   items:
