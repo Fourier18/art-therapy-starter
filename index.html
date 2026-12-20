@@ -2,36 +2,36 @@
 layout: default
 ---
 <section class="hero" id="top">
-  <div class="hero-text">
-    <h1>Art therapy, one rung at a time</h1>
+  <div class="splash">
+    <p class="folio">A reading path in six rungs</p>
+    <h1>Art therapy, <span class="hl">one rung</span> at a time</h1>
     <p class="lede">A reading path into art therapy: what it is, why it works, and what it looks like in a session. It opens with a graphic guide and climbs toward the clinical and technical literature.</p>
   </div>
-  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs.">
-    <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
-    <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
-    {% for r in site.data.ladder %}{% assign off = r.n | minus: 1 | times: 34 %}<rect class="rg" data-rung="{{ r.n }}" x="28" y="{{ 184 | minus: off }}" width="64" height="26" rx="3"/>
-    {% endfor %}
-  </svg>
+  <figure class="ladder-art">
+    <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs.">
+      <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
+      <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
+      {% for r in site.data.ladder %}{% assign off = r.n | minus: 1 | times: 34 %}<rect class="rg" data-rung="{{ r.n }}" x="28" y="{{ 184 | minus: off }}" width="64" height="26" rx="2"/>
+      {% endfor %}
+    </svg>
+  </figure>
 </section>
 
 <section id="ladder" class="block">
-  <h2>The ladder</h2>
-  <ol class="ladder">
+  <header class="chapter">
+    <span class="chap-no" aria-hidden="true">01</span>
+    <h2>The ladder</h2>
+  </header>
+  <ol class="page">
     {% for r in site.data.ladder %}
-    <li class="rung" data-rung="{{ r.n }}" id="rung-{{ r.n }}">
+    <li class="rung r{{ r.n }}" data-rung="{{ r.n }}" id="rung-{{ r.n }}">
       <article class="panel">
-        <div class="panel-head">
-          <span class="num" aria-hidden="true">{{ r.n }}</span>
-          <div>
-            <h3>{{ r.title }}</h3>
-            <p class="kind">{{ r.kind }}</p>
-            <p class="by">{{ r.by }}</p>
-          </div>
-        </div>
-        <p>{{ r.why }}</p>
-        <div class="panel-foot">
-          <span class="links">{% for l in r.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.text }}</a>{% endfor %}</span>
-        </div>
+        <span class="bignum" aria-hidden="true">{{ r.n }}</span>
+        <p class="kind">{{ r.kind }}</p>
+        <h3>{{ r.title }}</h3>
+        <p class="by">{{ r.by }}</p>
+        <p class="why">{{ r.why }}</p>
+        <p class="links">{% for l in r.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.text }}</a>{% endfor %}</p>
       </article>
     </li>
     {% endfor %}
@@ -39,17 +39,23 @@ layout: default
 </section>
 
 {% for g in site.data.resources %}
+{% assign cn = forloop.index | plus: 1 %}
 <section id="{{ g.id }}" class="block">
-  <h2>{{ g.title }}</h2>
+  <header class="chapter">
+    <span class="chap-no" aria-hidden="true">{% if cn < 10 %}0{% endif %}{{ cn }}</span>
+    <h2>{{ g.title }}</h2>
+  </header>
   <p class="intro">{{ g.intro }}</p>
   <ul class="items">
     {% for i in g.items %}
     <li>
-      <a class="name" href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>{% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
-      <p>{{ i.note }}</p>
+      <div class="card">
+        <a class="name" href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>
+        {% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
+        <p>{{ i.note }}</p>
+      </div>
     </li>
     {% endfor %}
   </ul>
 </section>
 {% endfor %}
-

@@ -1,12 +1,16 @@
 # Art Therapy, One Rung at a Time
 
-A small, minimalist resource page for readers new to art therapy. It offers a six-rung reading ladder that begins with a graphic guide and builds toward specialized texts, and book lists on addiction recovery and treatment centers, theory and practice.
+A small, minimalist resource page for readers new to art therapy. It offers a six-rung reading ladder that begins with a graphic guide and builds toward specialized texts, and book lists on addiction recovery and treatment centers, theory and practice. The page is laid out as a comic page: the ladder is a set of panels of different sizes, with numbered chapters for the lists below.
 
 ## Read it
 
 Live site: https://fourier18.github.io/art-therapy-starter/
 
 The page has a theme picker (Light, Dark, Forest Green, Azure Night, Desert Sunset, Arctic Dawn, Plum Midnight). Your choice is remembered in your browser.
+
+## Restore the earlier design
+
+The previous version of the site (a single-column reading ladder) is kept on the `v1-reading-ladder` branch.
 
 ## Add a resource
 
