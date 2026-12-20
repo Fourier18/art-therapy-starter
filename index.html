@@ -7,7 +7,7 @@ layout: default
     <p class="lede">A reading ladder for learning the basics of art therapy: what it is, why it works, and what it looks like in practice. It begins with a graphic guide and builds, step by step, toward more specialized and technical texts.</p>
     <p class="made-for">Made for Seth, to dip into whenever.</p>
   </div>
-  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs. Six rungs, from a graphic guide up to specialist texts.">
+  <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder with six rungs.">
     <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
     <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
     {% for r in site.data.ladder %}{% assign off = r.n | minus: 1 | times: 34 %}<rect class="rg" data-rung="{{ r.n }}" x="28" y="{{ 184 | minus: off }}" width="64" height="26" rx="3"/>
