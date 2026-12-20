@@ -6,7 +6,7 @@ A small, minimalist resource page for beginners learning the basics of art thera
 
 Live site: https://fourier18.github.io/art-therapy-starter/
 
-The page has a theme picker (Light, Dark, Forest Green, Azure Night, Plum Midnight). Your choice is remembered in your browser.
+The page has a theme picker (Light, Dark, Forest Green, Azure Night, Desert Sunset, Arctic Dawn, Plum Midnight). Your choice is remembered in your browser.
 
 ## Add a resource
 
