@@ -14,20 +14,6 @@ layout: default
   </svg>
 </section>
 
-<nav class="jump" id="jump" aria-label="Sections">
-  <a href="#what">What is it?</a>
-  <a href="#ladder">The ladder</a>
-  {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.nav }}</a>{% endfor %}
-  <a href="#words">Words</a>
-</nav>
-
-<section id="what" class="block">
-  <h2>What is art therapy?</h2>
-  <p>Art therapy is a mental health profession. The American Art Therapy Association describes it as using active art-making, the creative process, and applied psychological theory, inside a therapeutic relationship, to improve the lives of individuals, families and communities.</p>
-  <p>Skill at art is not the point. What matters is what making the picture helps a person notice, express and work through.</p>
-  <p class="note">One distinction shows up in nearly every beginner book. <strong>Art therapy</strong> is done by a trained clinician (in the US, art therapists hold a master's degree or higher). <strong>Art as therapy</strong> is the everyday healing many people find in drawing, painting or crafting on their own. Both matter. They are just not the same thing.</p>
-</section>
-
 <section id="ladder" class="block">
   <h2>The ladder</h2>
   <p class="intro">Six rungs, beginning with a graphic guide and building, step by step, toward more specialized and technical texts.</p>
@@ -67,21 +53,3 @@ layout: default
 </section>
 {% endfor %}
 
-<section id="words" class="block">
-  <h2>Common terms</h2>
-  <p class="intro">Terms that come up often in the books.</p>
-  <dl class="words">
-    <dt>Psychoanalytic and Jungian</dt>
-    <dd>Approaches that treat artwork as a window into unconscious feelings and symbols.</dd>
-    <dt>Humanistic or person-centred</dt>
-    <dd>Approaches that trust a person's own capacity to grow, with the therapist as a supportive guide.</dd>
-    <dt>Cognitive behavioural (CBT)</dt>
-    <dd>Approaches focused on the links between thoughts, feelings and behaviour, using art to explore and change patterns.</dd>
-    <dt>Mindfulness-based</dt>
-    <dd>Art-making used to stay present and calm, often as a way to manage stress and emotions.</dd>
-    <dt>Expressive arts therapy</dt>
-    <dd>The wider family that mixes art with music, movement, writing and drama.</dd>
-    <dt>Art-based assessment</dt>
-    <dd>Using drawings or art tasks to help understand a person's situation, always alongside other information.</dd>
-  </dl>
-</section>

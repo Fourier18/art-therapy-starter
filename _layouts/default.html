@@ -17,29 +17,33 @@
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-  <a class="skip" href="#what">Skip to content</a>
-  <header class="top">
-    <a class="brand" href="#top">The Reading Ladder</a>
+  <a class="skip" href="#ladder">Skip to content</a>
+  <header class="top" id="top-bar">
+    <div class="bar">
+      <a class="brand" href="#top">The Reading Ladder</a>
+      <label class="theme-pick"><span class="visually-hidden">Colour theme</span>
+        <select id="theme-select" aria-label="Colour theme">
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+          <option value="forest">Forest Green</option>
+          <option value="azure-night">Azure Night</option>
+          <option value="desert-sunset">Desert Sunset</option>
+          <option value="arctic-dawn">Arctic Dawn</option>
+          <option value="plum-midnight">Plum Midnight</option>
+        </select>
+      </label>
+    </div>
+    <nav class="jump" id="jump" aria-label="Sections">
+      <a href="#ladder">The ladder</a>
+      {% for g in site.data.resources %}<a href="#{{ g.id }}">{{ g.nav }}</a>{% endfor %}
+    </nav>
   </header>
 
   <main>
     {{ content }}
   </main>
 
-  <footer>
-    <p>Links go to publishers, associations and library guides. Descriptions are short summaries in plain words, so follow the links for the full details.</p>
-    <label class="theme-pick">Colour theme
-      <select id="theme-select">
-        <option value="light">Light</option>
-        <option value="dark">Dark</option>
-        <option value="forest">Forest Green</option>
-        <option value="azure-night">Azure Night</option>
-        <option value="desert-sunset">Desert Sunset</option>
-        <option value="arctic-dawn">Arctic Dawn</option>
-        <option value="plum-midnight">Plum Midnight</option>
-      </select>
-    </label>
-  </footer>
+  
 
   <script src="{{ '/assets/theme.js' | relative_url }}"></script>
 </body>
