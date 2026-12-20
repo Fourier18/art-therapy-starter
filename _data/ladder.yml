@@ -2,7 +2,6 @@
   title: A Graphic Guide to Art Therapy
   kind: Graphic guide
   why: The whole map in one sitting. It shows the key ideas, what happens in a session, and how people become art therapists, with the pictures doing real explanatory work.
-  next: If you want more, the next rung tells the stories behind the ideas.
   links:
     - text: Find the book
       url: https://www.lighthousebookshop.com/book/9781787753518
@@ -11,7 +10,6 @@
   title: Art Therapy, by Dave Edwards
   kind: Narrative prose
   why: A popular introduction that brings theory to life through case material and examples of real artwork made in sessions. It explains symbolism, play, transference and interpretation in plain language, and it reads like stories more than a textbook.
-  next: If you want more, the next rung adds the history and the evidence.
   links:
     - text: Publisher page
       url: https://visus-uk.sagepub.com/en-gb/afr/node/55650/www.sagepub.com
@@ -20,7 +18,6 @@
   title: Introduction to Art Therapy, by Judith Rubin
   kind: Scholarly foundations
   why: A landmark text, praised for its clear, straightforward style. It tells the history of the field and explains how a trained art therapist differs from someone who simply offers therapeutic art activities.
-  next: If you would rather look things up by topic, the handbooks are next.
   links:
     - text: Publisher page
       url: https://routledge.com/9780415960939
@@ -28,8 +25,7 @@
 - n: 4
   title: A handbook, by Case and Dalley or by Malchiodi
   kind: Reference
-  why: These are for dipping into. Pick a chapter that pulls at you, such as history, the brain, materials, or working with children, and follow your curiosity.
-  next: If you are curious how the different schools compare, try the next rung.
+  why: Reference books organized by topic, including history, the brain, materials, and work with children. Each chapter stands on its own.
   links:
     - text: Case and Dalley
       url: https://www.taylorfrancis.com/books/9780415815802
@@ -39,8 +35,7 @@
 - n: 5
   title: Art Therapy Theories, by Susan Hogan
   kind: Competing ideas
-  why: The first book that sets schools of thought side by side, including Jungian, Freudian, Gestalt, person-centred, cognitive behavioural, mindfulness, feminist and social-action approaches. Expect to underline things and to disagree.
-  next: If you want to go deeper, the last rung has specialist chapters from many authors.
+  why: The first book that sets schools of thought side by side, including Jungian, Freudian, Gestalt, person-centred, cognitive behavioural, mindfulness, feminist and social-action approaches.
   links:
     - text: Publisher page
       url: https://www.taylorfrancis.com/books/9780415836340
@@ -49,7 +44,6 @@
   title: Approaches to Art Therapy, or Foundations of Art Therapy
   kind: Advanced
   why: Many contributing authors, plenty of case examples, and a dense academic style. Foundations (2022) is the most current and ends each chapter with reflection questions and exercises.
-  next: That is the top. The side paths and lists below keep going from here.
   links:
     - text: Approaches (Rubin)
       url: https://www.routledge.com/9781138884557

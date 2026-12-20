@@ -1,23 +1,15 @@
 (function () {
   var root = document.documentElement;
 
-  /* Theme swatches */
-  var swatches = document.querySelectorAll("[data-theme-pick]");
-  function markTheme() {
-    var cur = root.getAttribute("data-theme") || "light";
-    swatches.forEach(function (b) {
-      b.setAttribute("aria-pressed", b.getAttribute("data-theme-pick") === cur ? "true" : "false");
+  /* Theme select */
+  var sel = document.getElementById("theme-select");
+  if (sel) {
+    sel.value = root.getAttribute("data-theme") || "light";
+    sel.addEventListener("change", function () {
+      root.setAttribute("data-theme", sel.value);
+      try { localStorage.setItem("at-theme", sel.value); } catch (e) {}
     });
   }
-  swatches.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var t = b.getAttribute("data-theme-pick");
-      root.setAttribute("data-theme", t);
-      try { localStorage.setItem("at-theme", t); } catch (e) {}
-      markTheme();
-    });
-  });
-  markTheme();
 
   /* Highlight the section you are in */
   var links = document.querySelectorAll("#jump a");

@@ -20,15 +20,6 @@
   <a class="skip" href="#what">Skip to content</a>
   <header class="top">
     <a class="brand" href="#top">The Reading Ladder</a>
-    <div class="swatches" role="group" aria-label="Colour theme">
-      <button type="button" class="sw" data-theme-pick="light"          style="--c:#0b7a70" aria-label="Light theme" title="Light"></button>
-      <button type="button" class="sw" data-theme-pick="dark"           style="--c:#38d5c3" aria-label="Dark theme" title="Dark"></button>
-      <button type="button" class="sw" data-theme-pick="forest"         style="--c:#4caf7a" aria-label="Forest Green theme" title="Forest Green"></button>
-      <button type="button" class="sw" data-theme-pick="azure-night"    style="--c:#3d9bff" aria-label="Azure Night theme" title="Azure Night"></button>
-      <button type="button" class="sw" data-theme-pick="desert-sunset"  style="--c:#ab4a1d" aria-label="Desert Sunset theme" title="Desert Sunset"></button>
-      <button type="button" class="sw" data-theme-pick="arctic-dawn"    style="--c:#16768b" aria-label="Arctic Dawn theme" title="Arctic Dawn"></button>
-      <button type="button" class="sw" data-theme-pick="plum-midnight"  style="--c:#b77ce8" aria-label="Plum Midnight theme" title="Plum Midnight"></button>
-    </div>
   </header>
 
   <main>
@@ -37,6 +28,17 @@
 
   <footer>
     <p>Links go to publishers, associations and library guides. Descriptions are short summaries in plain words, so follow the links for the full details.</p>
+    <label class="theme-pick">Colour theme
+      <select id="theme-select">
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+        <option value="forest">Forest Green</option>
+        <option value="azure-night">Azure Night</option>
+        <option value="desert-sunset">Desert Sunset</option>
+        <option value="arctic-dawn">Arctic Dawn</option>
+        <option value="plum-midnight">Plum Midnight</option>
+      </select>
+    </label>
   </footer>
 
   <script src="{{ '/assets/theme.js' | relative_url }}"></script>

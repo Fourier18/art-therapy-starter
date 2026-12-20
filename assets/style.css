@@ -40,12 +40,6 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .brand { font-family: var(--display); font-weight: 500; font-size: .95rem; color: var(--muted); text-decoration: none; }
 .brand:hover { color: var(--ink); }
-.swatches { display: flex; gap: .45rem; flex-wrap: wrap; }
-.sw {
-  width: 1.35rem; height: 1.35rem; border-radius: 50%; padding: 0; cursor: pointer;
-  background: var(--c); border: 2px solid var(--bg); box-shadow: 0 0 0 1.5px var(--muted);
-}
-.sw[aria-pressed="true"] { box-shadow: 0 0 0 2.5px var(--ink); }
 
 /* Hero */
 main { max-width: 50rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
@@ -55,7 +49,6 @@ h1 {
   line-height: 1.04; letter-spacing: -.025em; margin: 0 0 1rem;
 }
 .lede { font-size: 1.3rem; line-height: 1.55; color: var(--muted); margin: 0 0 1rem; max-width: 34rem; }
-.made-for { margin: 0 0 .9rem; font-family: var(--display); font-weight: 500; font-size: .95rem; color: var(--muted); }
 .hero-ladder { width: 100%; height: auto; }
 .hero-ladder .rail { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
 .hero-ladder .rg { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; }
@@ -124,6 +117,8 @@ h3 { font-family: var(--display); font-weight: 700; font-size: 1.2rem; line-heig
 .words dt { font-family: var(--display); font-weight: 700; margin-top: 1rem; }
 .words dd { margin: .1rem 0 0; color: var(--muted); }
 
+.theme-pick { display: block; margin-top: 1rem; font-family: var(--display); font-weight: 500; font-size: .9rem; }
+.theme-pick select { margin-left: .5rem; font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .25rem .5rem; }
 footer { max-width: 50rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; color: var(--muted); font-size: .95rem; border-top: 1px solid var(--line); }
 
 @media (max-width: 560px) {

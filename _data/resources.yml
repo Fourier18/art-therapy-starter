@@ -1,11 +1,11 @@
 - id: sidepaths
   nav: Side paths
   title: Side paths
-  intro: Detours between rungs. None are required, and all of them keep the climb fresh.
+  intro: Related books outside the main ladder.
   items:
     - title: The Soul's Palette
       by: Cathy Malchiodi
-      note: Written for general readers, with practical exercises. A good companion around rungs 2 and 3.
+      note: Written for general readers, with practical exercises.
       url: https://www.blinkist.com/content/topics/art-therapy-en
     - title: Art as Medicine
       by: Shaun McNiff
@@ -13,13 +13,13 @@
       url: https://www.naropa.edu/?p=73188
     - title: Mindfulness-Based Art Therapy Activities
       by: Jennie Powe Runde
-      note: A hands-on book of art activities for beginners. Between rungs 2 and 4, make art alongside the reading. Art therapy is learned partly by doing.
+      note: A hands-on book of art activities paired with mindfulness, aimed at beginners.
       url: https://bookauthority.org/books/beginner-art-therapy-books
 
 - id: gentle
   nav: Gentle reads
   title: Gentle first reads
-  intro: Light, approachable books to get a feel for the field before anything heavy.
+  intro: Light, approachable books that introduce the field.
   items:
     - title: A Graphic Guide to Art Therapy
       by: ""
@@ -37,7 +37,7 @@
 - id: handbooks
   nav: Handbooks
   title: The big handbooks
-  intro: Longer books you can dip into by chapter. Either one gives a solid base in both theory and practice.
+  intro: Longer reference books organized by chapter. Each gives a broad base in theory and practice.
   items:
     - title: Handbook of Art Therapy
       by: Caroline Case and Tessa Dalley
@@ -49,21 +49,21 @@
       url: https://www.guilford.com/books/Handbook-of-Art-Therapy/Cathy-Malchiodi/9781609189754
     - title: Foundations of Art Therapy, Theory and Applications
       by: Rastogi, Feldwisch, Pate and Scarce (editors)
-      note: The most recent of the group (2022). It blends psychology and neuroscience with cultural diversity, and every chapter ends with reflection questions and exercises you can try.
+      note: The most recent of the group (2022). It blends psychology and neuroscience with cultural diversity, and every chapter ends with reflection questions and exercises.
       url: https://shop.elsevier.com/books/foundations-of-art-therapy/rastogi/978-0-12-824308-4
 
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  intro: Art therapy borrows from several schools of psychology. These books lay the schools side by side.
+  intro: Art therapy draws on several schools of psychology. These books lay the schools side by side.
   items:
     - title: Art Therapy Theories, A Critical Introduction
       by: Susan Hogan
-      note: A neutral tour of the main approaches, including cognitive behavioural, Jungian, Freudian, Gestalt, person-centred, mindfulness, feminist and social-action art therapy. A good overview without much jargon, though it is light on hands-on technique.
+      note: A neutral tour of the main approaches, including cognitive behavioural, Jungian, Freudian, Gestalt, person-centred, mindfulness, feminist and social-action art therapy. An overview without much jargon, though it is lighter on hands-on technique.
       url: https://www.taylorfrancis.com/books/9780415836340
     - title: Approaches to Art Therapy
       by: edited by Judith Aron Rubin
-      note: Different experts each explain one theoretical approach and show how it turns into technique, with case examples and many images of client artwork. Step two, after the starter books.
+      note: Different experts each explain one theoretical approach and show how it turns into technique, with case examples and many images of client artwork.
       url: https://www.routledge.com/9781138884557
 
 - id: practice
@@ -77,7 +77,7 @@
       url: https://www.routledge.com/9780415682152
     - title: Mindfulness-Based Art Therapy Activities
       by: Jennie Powe Runde
-      note: A gentle, hands-on book of art activities paired with mindfulness, aimed at beginners who want to try things themselves.
+      note: A gentle, hands-on book of art activities paired with mindfulness, aimed at beginners.
       url: https://bookauthority.org/books/beginner-art-therapy-books
     - title: The Soul's Palette
       by: Cathy Malchiodi
@@ -87,7 +87,7 @@
 - id: watch
   nav: Watch
   title: Watch
-  intro: Seeing a session helps more than reading about one.
+  intro: Films and video collections showing sessions and the history of the field.
   items:
     - title: Art Therapy Has Many Faces
       by: Judith Aron Rubin
@@ -101,7 +101,7 @@
 - id: listen
   nav: Listen
   title: Listen
-  intro: Podcasts by working art therapists. Good for walks and car rides.
+  intro: Podcasts by working art therapists.
   items:
     - title: Art Therapy Is
       by: Jenn Seniuk
@@ -117,13 +117,13 @@
       url: https://podcasts.apple.com/vg/podcast/art-therapy-irl/id1577537950
     - title: More art therapy podcasts
       by: Feedspot
-      note: A running list of shows if you want to browse.
+      note: A running list of art therapy shows.
       url: https://podcast.feedspot.com/art_therapy_podcasts
 
 - id: sites
   nav: Websites
   title: Websites and reading lists
-  intro: Trustworthy places to keep exploring.
+  intro: Associations, reading lists and library guides.
   items:
     - title: American Art Therapy Association
       by: ""
@@ -153,7 +153,7 @@
 - id: journals
   nav: Journals
   title: Journals
-  intro: For later, once the basics feel comfortable.
+  intro: Academic journals in the field.
   items:
     - title: Art Therapy, Journal of the American Art Therapy Association
       by: ""
