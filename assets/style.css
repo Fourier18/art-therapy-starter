@@ -257,3 +257,5 @@ h3 {
 }
 
 .card .borrow { display: inline-block; margin-top: .35rem; padding: .12rem .45rem; border: 1.5px solid var(--edge); font-family: var(--display); font-weight: 700; font-size: .66rem; letter-spacing: .09em; text-transform: uppercase; background: var(--surface); color: var(--ink); }
+.card a.borrow { text-decoration: none; cursor: pointer; }
+.card a.borrow:hover, .card a.borrow:focus-visible { background: var(--accent); color: var(--on-accent); }
