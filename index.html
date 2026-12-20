@@ -51,7 +51,7 @@ layout: default
     <li>
       <div class="card">
         <a class="name" href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>
-        {% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}
+        {% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}{% if i.library %}<span class="borrow">Borrow from a library</span>{% endif %}
         <p>{{ i.note }}</p>
       </div>
     </li>

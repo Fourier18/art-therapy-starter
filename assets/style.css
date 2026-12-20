@@ -255,3 +255,5 @@ h3 {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+.card .borrow { display: inline-block; margin-top: .35rem; padding: .12rem .45rem; border: 1.5px solid var(--edge); font-family: var(--display); font-weight: 700; font-size: .66rem; letter-spacing: .09em; text-transform: uppercase; background: var(--surface); color: var(--ink); }

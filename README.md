@@ -14,7 +14,7 @@ Earlier designs are kept as branches: `v1-reading-ladder` (single-column six-run
 
 ## Add a resource
 
-The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages.
+The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages. Books priced above $30 new link to a Goodreads entry instead (marked "Borrow from a library") so they can be found at a library.
 
 ## Run it locally
 

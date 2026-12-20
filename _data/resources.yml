@@ -6,7 +6,8 @@
   - title: Group Process Made Visible
     by: Shirley Riley, 2001
     note: Art in group therapy, including day treatment programs.
-    url: https://www.routledge.com/Group-Process-Made-Visible-The-Use-of-Art-in-Group-Therapy/Riley/p/book/9781138011892
+    url: https://www.goodreads.com/search?q=9781138011892
+    library: true
   - title: Art therapy and brain networks in addiction recovery
     by: Patricia Quinn, 2025, free article
     note: Why art therapy may suit addiction and trauma.
@@ -23,27 +24,33 @@
   - title: 'Introduction to Art Therapy: Sources and Resources'
     by: Judith Rubin, 2nd ed., 2010
     note: Landmark text on the field and its history.
-    url: https://routledge.com/9780415960939
+    url: https://www.goodreads.com/search?q=9780415960939
+    library: true
   - title: The Handbook of Art Therapy
     by: Case, Dalley and Reddick, 4th ed., 2022
     note: The standard introductory handbook.
-    url: https://www.routledge.com/The-Handbook-of-Art-Therapy/Case-Dalley-Reddick/p/book/9781032055077
+    url: https://www.goodreads.com/search?q=9781032055077
+    library: true
   - title: Handbook of Art Therapy
     by: edited by Cathy Malchiodi, 2nd ed., 2011
     note: Neuroscience, ethics, and work with children and adults.
-    url: https://www.guilford.com/books/Handbook-of-Art-Therapy/Cathy-Malchiodi/9781609189754
+    url: https://www.goodreads.com/search?q=9781609189754
+    library: true
   - title: Foundations of Art Therapy
     by: Rastogi and others, 2022
     note: A newer textbook with reflection exercises.
-    url: https://shop.elsevier.com/books/foundations-of-art-therapy/rastogi/978-0-12-824308-4
+    url: https://www.goodreads.com/search?q=9780128243084
+    library: true
   - title: The Introductory Guide to Art Therapy
     by: Hogan and Coulter, 2014
     note: A trainee textbook that includes supervision.
-    url: https://www.routledge.com/9780415682152
+    url: https://www.goodreads.com/search?q=9780415682169
+    library: true
   - title: Art Psychotherapy
     by: Harriet Wadeson, 2nd ed., 2010
     note: A comprehensive text, with chapters on trauma and crisis.
-    url: https://www.barnesandnoble.com/w/art-psychotherapy-harriet-wadeson/1100622988
+    url: https://www.goodreads.com/search?q=9780470417003
+    library: true
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
@@ -52,11 +59,13 @@
   - title: Art Therapy Theories
     by: Susan Hogan, 2015
     note: The main schools of thought, side by side.
-    url: https://www.routledge.com/products/9780415836340
+    url: https://www.goodreads.com/search?q=9780415836340
+    library: true
   - title: Approaches to Art Therapy
     by: Van Den Berg and Rubin, 3rd ed., 2016
     note: Experts explain each approach and its technique.
-    url: https://www.routledge.com/9781138884557
+    url: https://www.goodreads.com/search?q=9781138884564
+    library: true
   - title: Dynamically Oriented Art Therapy
     by: Margaret Naumburg, 1966
     note: A founding text, rooted in Freudian psychology.
@@ -64,11 +73,13 @@
   - title: Art as Therapy
     by: Edith Kramer, 2000
     note: Argues that making art, not talking about it, is the heart of the work.
-    url: https://us.jkp.com/products/art-as-therapy
+    url: https://www.goodreads.com/search?q=9781853029028
+    library: true
   - title: Existential Art Therapy
     by: Bruce Moon, 3rd ed., 2009
     note: Art therapy and existential questions.
-    url: https://bookstore.uu.edu/ebook/9780398085575
+    url: https://www.goodreads.com/search?q=9780398078447
+    library: true
 - id: sidepaths
   nav: Make art yourself
   title: Make art yourself
