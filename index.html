@@ -51,7 +51,7 @@ layout: default
     <li>
       <div class="card">
         <a class="name" href="{{ i.url }}" target="_blank" rel="noopener">{{ i.title }}</a>
-        {% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}{% if i.library %}<a class="borrow" href="{{ i.url }}" target="_blank" rel="noopener">Borrow from a library &#8599;</a>{% endif %}
+        {% if i.by != "" %}<span class="by">{{ i.by }}</span>{% endif %}{% if i.mel %}<a class="borrow" href="https://elibrary.mel.org/search/X?SEARCH={{ i.mel | url_encode }}" target="_blank" rel="noopener">Borrow from a library &#8599;</a>{% endif %}
         <p>{{ i.note }}</p>
       </div>
     </li>

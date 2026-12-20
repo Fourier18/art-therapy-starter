@@ -14,7 +14,7 @@ Earlier designs are kept as branches: `v1-reading-ladder` (single-column six-run
 
 ## Add a resource
 
-The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages. Books priced above $30 new link to a Goodreads entry instead (marked with a "Borrow from a library" link) so they can be found at a library.
+The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages. Books priced above $30 new link to a Goodreads entry on the title, plus a "Borrow from a library" link: a MeLCat (Michigan eLibrary Catalog) search that a Michigan library card holder, for example through Petoskey District Library, can use to request the book. Set the search words in the item's `mel` field.
 
 ## Run it locally
 
