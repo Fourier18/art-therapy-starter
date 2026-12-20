@@ -14,6 +14,15 @@ layout: default
   </svg>
 </section>
 
+<section class="block contents" aria-labelledby="contents-h">
+  <h2 id="contents-h">What is on this page</h2>
+  <ul class="toc">
+    <li><a href="#ladder">The ladder</a><span>Six books in order, from a graphic guide to the most specialized texts.</span></li>
+    {% for g in site.data.resources %}<li><a href="#{{ g.id }}">{{ g.title }}</a><span>{{ g.intro }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
 <section id="ladder" class="block">
   <h2>The ladder</h2>
   <p class="intro">Six rungs, beginning with a graphic guide and building, step by step, toward more specialized and technical texts.</p>
