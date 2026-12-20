@@ -1,42 +1,48 @@
 - n: 1
-  title: A Graphic Guide to Art Therapy, by Huxtable, Schmanke and Wolf Bordonaro
+  title: A Graphic Guide to Art Therapy
   kind: Graphic guide
-  why: The whole map in one sitting. It shows the key ideas, what happens in a session, and how people become art therapists, with the pictures doing real explanatory work.
+  why: The whole field in one sitting, told through pictures and text.
   links:
   - text: Find the book
     url: https://www.lighthousebookshop.com/book/9781787753518
+  by: Huxtable, Schmanke and Wolf Bordonaro
 - n: 2
-  title: Art Therapy, by Dave Edwards (2nd ed., 2014)
+  title: Art Therapy
   kind: Case-based introduction
-  why: An accessible introductory textbook that brings theory to life through case studies and examples of real artwork made in sessions. It explains symbolism, play, transference and interpretation in plain language.
+  why: An accessible textbook that explains core ideas through real cases and session artwork.
   links:
   - text: Publisher page
     url: https://collegepublishing.sagepub.com/products/art-therapy-2-236811
+  by: Dave Edwards, 2014
 - n: 3
-  title: Art Therapy and Substance Abuse, by Libby Schmanke (2017)
+  title: Art Therapy and Substance Abuse
   kind: Addiction treatment
-  why: A handbook on art therapy with clients who have alcohol and other drug addictions. With case vignettes throughout, it covers common treatment models and how art therapy fits inside them, the bio-psycho-social side of addiction, and resistance to therapy.
+  why: A clinician's handbook on art therapy for alcohol and drug addiction, with case vignettes.
   links:
   - text: Publisher page
     url: https://www.hachette.co.uk/titles/libby-schmanke/art-therapy-and-substance-abuse/9781849057349/
+  by: Libby Schmanke, 2017
 - n: 4
-  title: Art Therapy in the Treatment of Addiction and Trauma, edited by Patricia Quinn (2020)
+  title: Art Therapy in the Treatment of Addiction and Trauma
   kind: Addiction and trauma
-  why: Chapters on how art therapy can uncover the triggers and underlying causes of addiction and trauma, and how it works with cognitive and co-occurring conditions. Populations include incarcerated people, military personnel and survivors of sexual exploitation.
+  why: How art therapy uncovers the triggers behind addiction and trauma, including work with incarcerated people and military personnel.
   links:
   - text: Publisher page
     url: https://us.jkp.com/products/art-therapy-in-the-treatment-of-addiction-and-trauma
+  by: edited by Patricia Quinn, 2020
 - n: 5
-  title: Group Process Made Visible, by Shirley Riley (2001)
+  title: Group Process Made Visible
   kind: Groups in treatment programs
-  why: On using art as an additional language in group therapy. Its settings include psychiatric hospital and day treatment programs.
+  why: Art as a second language in group therapy, with chapters on hospital and day treatment settings.
   links:
   - text: Publisher page
     url: https://www.routledge.com/Group-Process-Made-Visible-The-Use-of-Art-in-Group-Therapy/Riley/p/book/9781138011892
+  by: Shirley Riley, 2001
 - n: 6
-  title: Art therapy's engagement of brain networks for enduring recovery from addiction, by Patricia Quinn (2025)
+  title: Art therapy's engagement of brain networks for enduring recovery from addiction
   kind: Research article, free to read
-  why: A peer-reviewed paper proposing that art therapy activates key neural networks affected by trauma and addiction. It gives two case examples and calls for more empirical research.
+  why: A free, peer-reviewed paper on why art therapy may help recovery from addiction.
   links:
   - text: Read the article
     url: https://www.frontiersin.org/articles/10.3389/fpsyt.2024.1458063/full
+  by: Patricia Quinn, 2025

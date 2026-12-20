@@ -1,117 +1,117 @@
 - id: recovery
   nav: Addiction recovery
   title: Treatment centers and addiction recovery
-  intro: Art therapy as it is used in treatment programs and recovery from drug and alcohol addiction.
+  intro: Art therapy in treatment programs and addiction recovery.
   items:
-  - title: 'Art Therapy and Substance Abuse: Enabling Recovery from Alcohol and Other Drug Addiction (2017)'
-    by: Libby Schmanke
-    note: A handbook written for art therapists and students working with clients who have addictions. The chapters include assessment, group work, feelings and trauma, spirituality, and families in crisis and in recovery, plus an appendix of techniques and activities.
+  - title: Art Therapy and Substance Abuse
+    by: Libby Schmanke, 2017
+    note: Handbook for art therapists working with clients who have addictions.
     url: https://www.hachette.co.uk/titles/libby-schmanke/art-therapy-and-substance-abuse/9781849057349/
-  - title: Art Therapy in the Treatment of Addiction and Trauma (2020)
-    by: edited by Patricia Quinn
-    note: Written for clinicians and students in art therapy and addiction or trauma treatment. It covers how art therapy can uncover triggers and root causes, and includes chapters on incarcerated people, military personnel and survivors of sexual exploitation.
+  - title: Art Therapy in the Treatment of Addiction and Trauma
+    by: edited by Patricia Quinn, 2020
+    note: Triggers, root causes, and special populations.
     url: https://us.jkp.com/products/art-therapy-in-the-treatment-of-addiction-and-trauma
-  - title: 'Group Process Made Visible: The Use of Art in Group Therapy (2001)'
-    by: Shirley Riley
-    note: Art as an additional language in group therapy, with chapters on settings that include psychiatric hospital and day treatment programs.
+  - title: Group Process Made Visible
+    by: Shirley Riley, 2001
+    note: Art in group therapy, including day treatment programs.
     url: https://www.routledge.com/Group-Process-Made-Visible-The-Use-of-Art-in-Group-Therapy/Riley/p/book/9781138011892
-  - title: Art therapy's engagement of brain networks for enduring recovery from addiction (2025)
-    by: Patricia Quinn, free article
-    note: Looks at trauma in substance use disorder treatment and proposes that art therapy activates neural networks affected by addiction and trauma. It notes that more empirical research is needed.
+  - title: Art therapy and brain networks in addiction recovery
+    by: Patricia Quinn, 2025, free article
+    note: Why art therapy may suit addiction and trauma.
     url: https://www.frontiersin.org/articles/10.3389/fpsyt.2024.1458063/full
-  - title: The use of art and music therapy in substance abuse treatment programs (2014)
-    by: Journal of Addictions Nursing, free abstract
-    note: A survey of treatment programs. It found that 36.8% offered art therapy, and that offering it was linked to programs that used Motivational Enhancement Therapy.
+  - title: Art and music therapy in substance abuse treatment programs
+    by: Journal of Addictions Nursing, 2014, free abstract
+    note: 'A survey: 36.8% of programs offered art therapy.'
     url: https://pubmed.ncbi.nlm.nih.gov/25514689/
 - id: sidepaths
   nav: Side paths
   title: Side paths
   intro: Related books outside the main ladder.
   items:
-  - title: The Soul's Palette (2002)
-    by: Cathy Malchiodi
-    note: Written for general readers, with practical exercises.
+  - title: The Soul's Palette
+    by: Cathy Malchiodi, 2002
+    note: Exercises for general readers.
     url: https://penguinrandomhouse.com/books/106456/the-souls-palette-by-cathy-a-malchiodi
-  - title: 'Art as Medicine: Creating a Therapy of the Imagination (1992)'
-    by: Shaun McNiff
-    note: A reflective book about art-making as a healing practice and the techniques that grow from it. Less clinical than the handbooks.
+  - title: Art as Medicine
+    by: Shaun McNiff, 1992
+    note: Art-making as a healing practice.
     url: https://www.penguin.com.au/books/art-as-medicine-9780834827288
-  - title: Mindfulness-Based Art Therapy Activities (2023)
-    by: Jennie Powe Runde
-    note: A hands-on book of art activities paired with mindfulness, aimed at beginners.
+  - title: Mindfulness-Based Art Therapy Activities
+    by: Jennie Powe Runde, 2023
+    note: Mindful art projects for beginners.
     url: https://www.penguin.com.au/books/mindfulness-based-art-therapy-activities-9798886501223
-  - title: 'Art Is a Way of Knowing: A Guide to Self-Knowledge and Spiritual Fulfillment through Creativity (1995)'
-    by: Pat B. Allen
-    note: Written by a registered art therapist for anyone, artistic or not, who wants to use art-making to know themselves better. It draws on her own path as a student, art therapist, teacher and artist.
+  - title: Art Is a Way of Knowing
+    by: Pat B. Allen, 1995
+    note: Using art for self-knowledge, by an art therapist.
     url: https://www.penguin.com.au/books/art-is-a-way-of-knowing-9781570620782
-  - title: The Art Therapy Sourcebook (2nd ed., 2006)
-    by: Cathy Malchiodi
-    note: Step-by-step exercises for stimulating creativity, with guidance on interpreting the resulting artwork.
+  - title: The Art Therapy Sourcebook
+    by: Cathy Malchiodi, 2nd ed., 2006
+    note: Step-by-step exercises and how to read the results.
     url: https://mhprofessional.com/art-therapy-sourcebook-9780071468275-usa
 - id: gentle
   nav: Gentle reads
   title: Gentle first reads
-  intro: Light, approachable books that introduce the field.
+  intro: Easy ways in.
   items:
   - title: A Graphic Guide to Art Therapy
-    by: Amy E. Huxtable, Libby Schmanke and Gaelynn P. Wolf Bordonaro
-    note: Written in the style of a graphic novel. It introduces the key ideas, theory and practice through pictures and text, and explains what the job involves and how people become art therapists.
+    by: Huxtable, Schmanke and Wolf Bordonaro
+    note: Key ideas and the career path, in pictures.
     url: https://www.lighthousebookshop.com/book/9781787753518
-  - title: Art Therapy (2nd ed., 2014)
-    by: Dave Edwards
-    note: An accessible introductory textbook by a practising art therapist. It explains big ideas such as symbols, play, transference and interpretation, then shows how they work in real sessions.
+  - title: Art Therapy
+    by: Dave Edwards, 2nd ed., 2014
+    note: Symbols, play and transference, shown in real sessions.
     url: https://collegepublishing.sagepub.com/products/art-therapy-2-236811
 - id: handbooks
   nav: Handbooks
   title: Handbooks and textbooks
-  intro: Longer reference books and trainee textbooks. Each gives a broad base in theory and practice.
+  intro: Reference books and textbooks.
   items:
-  - title: 'Introduction to Art Therapy: Sources and Resources (2nd ed., 2010)'
-    by: Judith Aron Rubin
-    note: A landmark scholarly introduction. It makes clear how a trained art therapist differs from a teacher or artist who offers therapeutic activities, and comes with images and video clips.
+  - title: 'Introduction to Art Therapy: Sources and Resources'
+    by: Judith Rubin, 2nd ed., 2010
+    note: Landmark text on the field and its history.
     url: https://routledge.com/9780415960939
-  - title: The Handbook of Art Therapy (3rd ed.)
-    by: Caroline Case and Tessa Dalley
-    note: Often described as the standard introductory text. It covers what art therapists do, where they work, and how and why art and therapy combine.
+  - title: The Handbook of Art Therapy
+    by: Case and Dalley, 3rd ed.
+    note: The standard introductory handbook.
     url: https://www.taylorfrancis.com/books/9780415815802
-  - title: Handbook of Art Therapy (2nd ed., 2011)
-    by: edited by Cathy Malchiodi
-    note: A complete overview that runs from neuroscience and materials to ethics, clinical approaches, and work with children, adults, families and couples. Aimed at mental health professionals and students.
+  - title: Handbook of Art Therapy
+    by: edited by Cathy Malchiodi, 2nd ed., 2011
+    note: Neuroscience, ethics, and work with children and adults.
     url: https://www.guilford.com/books/Handbook-of-Art-Therapy/Cathy-Malchiodi/9781609189754
-  - title: Foundations of Art Therapy, Theory and Applications
-    by: Rastogi, Feldwisch, Pate and Scarce (editors)
-    note: The most recent of the group (2022). It blends psychology and neuroscience with cultural diversity, and every chapter ends with reflection questions and exercises.
+  - title: Foundations of Art Therapy
+    by: Rastogi and others, 2022
+    note: A newer textbook with reflection exercises.
     url: https://shop.elsevier.com/books/foundations-of-art-therapy/rastogi/978-0-12-824308-4
-  - title: The Introductory Guide to Art Therapy, Experiential Teaching and Learning (2014)
-    by: Susan Hogan and Annette Coulter
-    note: Written for trainees. It covers working with children, couples, families and offenders, plus supervision and professional issues.
+  - title: The Introductory Guide to Art Therapy
+    by: Hogan and Coulter, 2014
+    note: A trainee textbook that includes supervision.
     url: https://www.routledge.com/9780415682152
-  - title: Art Psychotherapy (2nd ed., 2010)
-    by: Harriet Wadeson
-    note: A comprehensive 592-page text on the theory and practice of art therapy. It covers clinical considerations, education, history and treatment for a range of presenting problems, and its second edition adds chapters on trauma, crisis, multicultural considerations and community art therapy.
+  - title: Art Psychotherapy
+    by: Harriet Wadeson, 2nd ed., 2010
+    note: A comprehensive text, with chapters on trauma and crisis.
     url: https://www.barnesandnoble.com/w/art-psychotherapy-harriet-wadeson/1100622988
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  intro: Art therapy draws on several schools of psychology. The first two books lay the schools side by side. The rest go deeper into single founding ideas.
+  intro: The ideas behind it.
   items:
-  - title: Art Therapy Theories, A Critical Introduction
-    by: Susan Hogan (2015)
-    note: A neutral tour of the main approaches, including cognitive behavioural, Jungian, Freudian, Gestalt, person-centred, mindfulness, feminist and social-action art therapy. An overview without much jargon, though it is lighter on hands-on technique.
+  - title: Art Therapy Theories
+    by: Susan Hogan, 2015
+    note: The main schools of thought, side by side.
     url: https://www.taylorfrancis.com/books/9780415836340
-  - title: Approaches to Art Therapy, Theory and Technique (3rd ed., 2016)
-    by: edited by Judith Aron Rubin and Zachary Van Den Berg
-    note: Different experts each explain one theoretical approach and show how it turns into technique, with case examples and over 100 images of client artwork.
+  - title: Approaches to Art Therapy
+    by: Van Den Berg and Rubin, 3rd ed., 2016
+    note: Experts explain each approach and its technique.
     url: https://www.routledge.com/9781138884557
-  - title: 'Dynamically Oriented Art Therapy: Its Principles and Practice (1966)'
-    by: Margaret Naumburg
-    note: A founding text by one of the first major theorists of art therapy. It builds on Freudian theory and the idea that a person's fundamental thoughts and feelings come from the unconscious.
+  - title: Dynamically Oriented Art Therapy
+    by: Margaret Naumburg, 1966
+    note: A founding, Freud-based approach.
     url: https://pep-web.org/search/document/PAQ.037.0141A
-  - title: 'Art as Therapy: Collected Papers (2000)'
-    by: Edith Kramer, edited by Lani Gerity
-    note: Papers by another pioneer, who argues that art-making itself is central to practice and cautions against making words primary and art secondary.
+  - title: Art as Therapy
+    by: Edith Kramer, 2000
+    note: Argues that making art is central.
     url: https://www.hachette.co.uk/titles/edith-kramer/art-as-therapy/9781853029028/
-  - title: 'Existential Art Therapy: The Canvas Mirror (3rd ed., 2009)'
-    by: Bruce L. Moon
-    note: Links art psychotherapy to the core questions of existentialism, drawing on the author's work with his patients. Long regarded as a classic.
+  - title: Existential Art Therapy
+    by: Bruce Moon, 3rd ed., 2009
+    note: Art therapy and existential questions.
     url: https://bookstore.uu.edu/ebook/9780398085575

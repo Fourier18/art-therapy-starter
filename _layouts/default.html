@@ -33,6 +33,14 @@
         </select>
       </label>
     </div>
+    <label class="jump-pick"><span class="theme-label">Jump to</span>
+      <select id="jump-select">
+        <option value="">Choose a section</option>
+        <option value="ladder">The ladder</option>
+        {% for g in site.data.resources %}<option value="{{ g.id }}">{{ g.title }}</option>
+        {% endfor %}
+      </select>
+    </label>
   </header>
 
   <main>
