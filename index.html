@@ -3,12 +3,12 @@ layout: default
 ---
 <section class="hero" id="top">
   <div class="splash">
-    <p class="folio">A reading path in {{ site.data.ladder | size }} rungs</p>
-    <h1>Art therapy, <span class="hl">one rung</span> at a time</h1>
-    <p class="lede">A reading path into art therapy: what it is, why it works, and what it looks like in a session. It opens with a graphic guide and climbs toward the clinical and technical literature.</p>
+    <p class="folio">A reference page, {{ site.data.ladder | size }} core books and {{ site.data.resources | size }} shelves</p>
+    <h1>Art therapy, <span class="hl">a reading</span> reference</h1>
+    <p class="lede">Books and articles on art therapy: what it is, why it works, and what it looks like in a session. The core list runs from a graphic-novel overview to clinical and technical literature on addiction and trauma, with further shelves on handbooks, theory and making art.</p>
   </div>
   <figure class="ladder-art">
-    <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder of {{ site.data.ladder | size }} rungs.">
+    <svg class="hero-ladder" id="hero-ladder" viewBox="0 0 120 230" role="img" aria-label="A ladder of {{ site.data.ladder | size }} rungs, a motif for books ordered from general to specialized.">
       <line class="rail" x1="28" y1="6" x2="28" y2="224"/>
       <line class="rail" x1="92" y1="6" x2="92" y2="224"/>
       {% for r in site.data.ladder %}{% assign off = r.n | minus: 1 | times: 52 %}<rect class="rg{% if forloop.last %} top{% endif %}" data-rung="{{ r.n }}" x="28" y="{{ 184 | minus: off }}" width="64" height="26" rx="2"/>
@@ -17,20 +17,10 @@ layout: default
   </figure>
 </section>
 
-<section class="guide" aria-labelledby="guide-title">
-  <h2 id="guide-title" class="guide-title">How to use this page</h2>
-  <p class="guide-text">Start at rung 1 and climb. Each book assumes the one before it. After the ladder, shelves branch off, and each one says when to pick it up.</p>
-  <ul class="route">
-    <li class="start"><a href="#ladder"><strong>The ladder</strong><span>Start here, in order</span></a></li>
-    {% for g in site.data.resources %}<li><a href="#{{ g.id }}"><strong>{{ g.title }}</strong><span>{{ g.when }}</span></a></li>
-    {% endfor %}
-  </ul>
-</section>
-
 <section id="ladder" class="block">
   <header class="chapter">
     <span class="chap-no" aria-hidden="true">01</span>
-    <h2>The ladder</h2>
+    <h2>Core books, general to specialized</h2>
   </header>
   <ol class="page">
     {% for r in site.data.ladder %}
@@ -55,7 +45,7 @@ layout: default
     <span class="chap-no" aria-hidden="true">{% if cn < 10 %}0{% endif %}{{ cn }}</span>
     <h2>{{ g.title }}</h2>
   </header>
-  <p class="intro"><span class="when">{{ g.when }}.</span> {{ g.intro }}</p>
+  <p class="intro">{{ g.intro }}</p>
   <ul class="items">
     {% for i in g.items %}
     <li>

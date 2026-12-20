@@ -1,6 +1,6 @@
-# Art Therapy, One Rung at a Time
+# Art Therapy, a Reading Reference
 
-A small, minimalist resource page for readers new to art therapy. It offers a four-rung reading ladder that begins with a graphic guide and builds toward addiction and trauma work. Four shelves branch off the ladder (addiction recovery, reference handbooks, theory, and making art yourself), and a route map at the top says when to pick each one up. The page is laid out as a comic page, with the ladder as a set of panels of different sizes.
+A reference page of books and articles on art therapy. A core list of four books runs from a graphic-novel overview to clinical literature on addiction and trauma, shown as a ladder motif. Four shelves follow (addiction recovery, reference handbooks, theory, and making art yourself). Everything is presented as a reference, with no prescribed reading order. The page is laid out as a comic page, with the core list as panels of different sizes.
 
 ## Read it
 
@@ -14,7 +14,7 @@ Earlier designs are kept as branches: `v1-reading-ladder` (single-column six-run
 
 ## Add a resource
 
-The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`, where its `when` line feeds the route map. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages.
+The four ladder rungs live in `_data/ladder.yml`; each shelf lives in `_data/resources.yml`. Add an item under any shelf with a `title`, `by`, `note` and `url`, commit, and the site rebuilds on its own. Book links should point to US-based sellers or publisher pages.
 
 ## Run it locally
 

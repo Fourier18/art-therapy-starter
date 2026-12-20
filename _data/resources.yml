@@ -1,8 +1,7 @@
 - id: recovery
   nav: Addiction recovery
-  title: Continue into addiction recovery
-  when: After rung 4
-  intro: The last two rungs move into addiction treatment. These pick up from there, with group work in treatment programs, the brain science, and a survey of how common art therapy is in those programs.
+  title: Addiction recovery
+  intro: "Further reading on addiction treatment: group work in treatment programs, the brain science, and a survey of how common art therapy is in those programs."
   items:
   - title: Group Process Made Visible
     by: Shirley Riley, 2001
@@ -19,8 +18,7 @@
 - id: handbooks
   nav: Handbooks
   title: Reference handbooks
-  when: Whenever you want the full picture
-  intro: Books to dip into by chapter when rung 2 leaves you wanting more on the history of the field, how it is practiced, and how art therapists are trained.
+  intro: Books on the history of the field, how it is practiced, and how art therapists are trained, organized for reading by chapter.
   items:
   - title: 'Introduction to Art Therapy: Sources and Resources'
     by: Judith Rubin, 2nd ed., 2010
@@ -49,8 +47,7 @@
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  when: Once the basics feel familiar
-  intro: The ideas behind the methods on the ladder, with the main schools of thought and why each holds that making art helps.
+  intro: The ideas behind the methods, with the main schools of thought and why each holds that making art helps.
   items:
   - title: Art Therapy Theories
     by: Susan Hogan, 2015
@@ -75,8 +72,7 @@
 - id: sidepaths
   nav: Make art yourself
   title: Make art yourself
-  when: Any time, off the ladder
-  intro: These sit beside the ladder rather than on it. They are about making art for your own sake, written by art therapists, and can be read in any order.
+  intro: Books about making art for your own sake, written by art therapists.
   items:
   - title: The Soul's Palette
     by: Cathy Malchiodi, 2002

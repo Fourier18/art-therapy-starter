@@ -112,29 +112,6 @@ h1 {
 .hero-ladder .rg.top { fill: var(--accent); }
 
 
-/* ---------- Route map ---------- */
-.guide { margin: 3.2rem 0 0; }
-.guide-title {
-  display: inline-block; margin: 0 0 .9rem; padding: .4rem .9rem; background: var(--ink); color: var(--bg);
-  font-family: var(--display); font-weight: 700; font-size: .74rem; letter-spacing: .16em; text-transform: uppercase;
-}
-.guide-text { margin: 0 0 1.1rem; max-width: 42rem; font-size: 1.18rem; }
-.route { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); grid-template-columns: 1fr; }
-.route a {
-  display: flex; flex-direction: column; gap: .25rem; height: 100%; padding: .85rem 1rem 1rem;
-  background: var(--surface); color: var(--ink); text-decoration: none;
-  border: 2px solid var(--ink); box-shadow: 4px 4px 0 var(--edge);
-}
-.route strong { font-family: var(--display); font-weight: 800; font-size: 1.08rem; line-height: 1.12; letter-spacing: -.015em; }
-.route span { font-family: var(--display); font-weight: 500; font-size: .74rem; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
-.route .start a { background: var(--accent); color: var(--on-accent); }
-.route .start span { color: color-mix(in srgb, var(--on-accent) 85%, transparent); }
-.route a:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--edge); }
-.intro .when {
-  display: inline-block; margin-right: .3rem; padding: .05rem .5rem; background: var(--accent); color: var(--on-accent);
-  font-family: var(--display); font-weight: 700; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
-}
-
 /* ---------- Chapters ---------- */
 .block { margin: 4.5rem 0 0; scroll-margin-top: 8rem; }
 .chapter { display: flex; align-items: flex-end; gap: 1rem; margin: 0 0 1rem; padding-bottom: .7rem; border-bottom: var(--rule) solid var(--ink); }
@@ -229,8 +206,6 @@ h3 {
   .splash { padding: 3.2rem 2.6rem 3rem; }
   .folio { margin: -3.2rem 0 2.2rem -2.6rem; }
   .ladder-art { min-height: 22rem; }
-
-  .route { grid-template-columns: repeat(5, 1fr); }
   .page { grid-template-columns: repeat(12, 1fr); }
   .r1 { grid-column: 1 / -1; }
   .r2 { grid-column: 1 / span 7; }
