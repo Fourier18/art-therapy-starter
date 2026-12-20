@@ -1,12 +1,12 @@
 :root {
-  --bg: #f2f7f6;
+  --bg: #f5f5f5;
   --surface: #ffffff;
-  --ink: #11201f;
-  --muted: #4d6663;
+  --ink: #1a1a1a;
+  --muted: #555555;
   --accent: #0b7a70;
   --on-accent: #ffffff;
-  --line: #c9dad7;
-  --edge: #11201f;
+  --line: #d9d9d9;
+  --edge: #1a1a1a;
   --display: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
   --text: "Newsreader", Georgia, "Times New Roman", serif;
 }
