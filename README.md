@@ -1,6 +1,6 @@
 # Art Therapy, One Rung at a Time
 
-A small, minimalist resource page for beginners learning the basics of art therapy. It offers a six-rung reading ladder that begins with a graphic guide and builds toward specialized texts, and curated book lists for theory and practice.
+A small, minimalist resource page for beginners learning the basics of art therapy. It offers a six-rung reading ladder that begins with a graphic guide and builds toward specialized texts, and book lists on addiction recovery and treatment centers, theory and practice.
 
 ## Read it
 

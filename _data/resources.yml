@@ -1,3 +1,28 @@
+- id: recovery
+  nav: Addiction recovery
+  title: Treatment centers and addiction recovery
+  intro: Art therapy as it is used in treatment programs and recovery from drug and alcohol addiction.
+  items:
+  - title: 'Art Therapy and Substance Abuse: Enabling Recovery from Alcohol and Other Drug Addiction (2017)'
+    by: Libby Schmanke
+    note: A handbook written for art therapists and students working with clients who have addictions. The chapters include assessment, group work, feelings and trauma, spirituality, and families in crisis and in recovery, plus an appendix of techniques and activities.
+    url: https://www.hachette.co.uk/titles/libby-schmanke/art-therapy-and-substance-abuse/9781849057349/
+  - title: Art Therapy in the Treatment of Addiction and Trauma (2020)
+    by: edited by Patricia Quinn
+    note: Written for clinicians and students in art therapy and addiction or trauma treatment. It covers how art therapy can uncover triggers and root causes, and includes chapters on incarcerated people, military personnel and survivors of sexual exploitation.
+    url: https://us.jkp.com/products/art-therapy-in-the-treatment-of-addiction-and-trauma
+  - title: 'Group Process Made Visible: The Use of Art in Group Therapy (2001)'
+    by: Shirley Riley
+    note: Art as an additional language in group therapy, with chapters on settings that include psychiatric hospital and day treatment programs.
+    url: https://www.routledge.com/Group-Process-Made-Visible-The-Use-of-Art-in-Group-Therapy/Riley/p/book/9781138011892
+  - title: Art therapy's engagement of brain networks for enduring recovery from addiction (2025)
+    by: Patricia Quinn, free article
+    note: Looks at trauma in substance use disorder treatment and proposes that art therapy activates neural networks affected by addiction and trauma. It notes that more empirical research is needed.
+    url: https://www.frontiersin.org/articles/10.3389/fpsyt.2024.1458063/full
+  - title: The use of art and music therapy in substance abuse treatment programs (2014)
+    by: Journal of Addictions Nursing, free abstract
+    note: A survey of treatment programs. It found that 36.8% offered art therapy, and that offering it was linked to programs that used Motivational Enhancement Therapy.
+    url: https://pubmed.ncbi.nlm.nih.gov/25514689/
 - id: sidepaths
   nav: Side paths
   title: Side paths
