@@ -38,7 +38,7 @@
     url: https://www.penguinrandomhouse.com/books/112500/art-as-medicine-by-shaun-mcniff/
   - title: Mindfulness-Based Art Therapy Activities
     by: Jennie Powe Runde, 2023
-    note: Mindful art projects for beginners.
+    note: Mindfulness-centered art exercises aimed at focus, awareness and self-compassion.
     url: https://www.barnesandnoble.com/w/mindfulness-based-art-therapy-activities-jennie-powe-runde-mft-reat/1142657053
   - title: Art Is a Way of Knowing
     by: Pat B. Allen, 1995
@@ -49,9 +49,9 @@
     note: Step-by-step exercises and how to read the results.
     url: https://mhprofessional.com/art-therapy-sourcebook-9780071468275-usa
 - id: gentle
-  nav: Gentle reads
-  title: Gentle first reads
-  intro: Two approachable places to start.
+  nav: First reads
+  title: First reads
+  intro: Two accessible entry points into the field.
   items:
   - title: A Graphic Guide to Art Therapy
     by: Huxtable, Schmanke and Wolf Bordonaro
