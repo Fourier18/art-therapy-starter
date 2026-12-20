@@ -15,6 +15,10 @@
     url: https://www.goodreads.com/search?q=9781446201800
   - text: Borrow from a library
     url: https://elibrary.mel.org/search/X?SEARCH=art+therapy+edwards
+  - text: Search eBay for used
+    url: https://www.ebay.com/sch/i.html?_nkw=Art+Therapy+Edwards+SAGE&_sacat=267&_sop=15
+  - text: Search AbeBooks for used
+    url: https://www.abebooks.com/servlet/SearchResults?kn=Art+Therapy+Edwards+SAGE
   by: Dave Edwards, 2014
 - n: 3
   title: Art Therapy and Substance Abuse
@@ -25,6 +29,10 @@
     url: https://www.goodreads.com/search?q=9781849057349
   - text: Borrow from a library
     url: https://elibrary.mel.org/search/X?SEARCH=art+therapy+substance+abuse+schmanke
+  - text: Search eBay for used
+    url: https://www.ebay.com/sch/i.html?_nkw=Art+Therapy+and+Substance+Abuse+Schmanke&_sacat=267&_sop=15
+  - text: Search AbeBooks for used
+    url: https://www.abebooks.com/servlet/SearchResults?kn=Art+Therapy+and+Substance+Abuse+Schmanke
   by: Libby Schmanke, 2017
 - n: 4
   title: Art Therapy in the Treatment of Addiction and Trauma
@@ -33,6 +41,8 @@
   links:
   - text: Goodreads entry
     url: https://www.goodreads.com/search?q=9781785927867
-  - text: Borrow from a library
-    url: https://elibrary.mel.org/search/X?SEARCH=art+therapy+treatment+addiction+trauma+quinn
+  - text: Search eBay for used
+    url: https://www.ebay.com/sch/i.html?_nkw=Art+Therapy+Treatment+of+Addiction+and+Trauma+Quinn&_sacat=267&_sop=15
+  - text: Search AbeBooks for used
+    url: https://www.abebooks.com/servlet/SearchResults?kn=Art+Therapy+Treatment+of+Addiction+and+Trauma+Quinn
   by: edited by Patricia Quinn, 2020

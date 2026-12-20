@@ -59,3 +59,42 @@ layout: default
   </ul>
 </section>
 {% endfor %}
+{% assign bn = site.data.resources | size | plus: 2 %}
+<section id="bibliography" class="block">
+  <header class="chapter">
+    <span class="chap-no" aria-hidden="true">{% if bn < 10 %}0{% endif %}{{ bn }}</span>
+    <h2>Suggested reading, with institutional access</h2>
+  </header>
+  <p class="intro">Textbook-priced books, each $40 or more new. They suit readers with a university or library connection, and used copies often cost far less.</p>
+  <ul class="biblio">
+    {% for b in site.data.bibliography %}
+    <li>
+      <p class="bib-head"><a class="name" href="{{ b.url }}" target="_blank" rel="noopener">{{ b.title }}</a> <span class="by">{{ b.by }}</span></p>
+      <p class="bib-note">{{ b.note }}</p>
+      <p class="bib-links">
+        {% if b.mel %}<a class="borrow" href="https://elibrary.mel.org/search/X?SEARCH={{ b.mel | url_encode }}" target="_blank" rel="noopener">Borrow from a library &#8599;</a>{% endif %}
+        <a class="borrow" href="https://www.ebay.com/sch/i.html?_nkw={{ b.q | url_encode }}&amp;_sacat=267&amp;_sop=15" target="_blank" rel="noopener">Search eBay for used &#8599;</a>
+        <a class="borrow" href="https://www.abebooks.com/servlet/SearchResults?kn={{ b.q | url_encode }}" target="_blank" rel="noopener">Search AbeBooks for used &#8599;</a>
+      </p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% assign pn = site.data.resources | size | plus: 3 %}
+<section id="petoskey" class="block">
+  <header class="chapter">
+    <span class="chap-no" aria-hidden="true">{% if pn < 10 %}0{% endif %}{{ pn }}</span>
+    <h2>Available at Petoskey District Library</h2>
+  </header>
+  <p class="intro">Related titles found in the Petoskey District Library catalog, all showing as available at the catalog update of December 3, 2026.</p>
+  <details class="pdl">
+    <summary>Show the Petoskey titles ({% assign tot = 0 %}{% for g in site.data.petoskey %}{% assign tot = tot | plus: g.items.size %}{% endfor %}{{ tot }})</summary>
+    {% for g in site.data.petoskey %}
+    <h3>{{ g.group }}</h3>
+    <ul>
+      {% for i in g.items %}<li><a href="https://petoskey.bibliocommons.com/v2/record/{{ i.id }}" target="_blank" rel="noopener">{{ i.title }}</a> <span class="by">{{ i.by }}</span></li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+  </details>
+</section>
