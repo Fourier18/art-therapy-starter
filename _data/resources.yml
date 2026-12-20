@@ -15,6 +15,14 @@
     by: Jennie Powe Runde
     note: A hands-on book of art activities paired with mindfulness, aimed at beginners.
     url: https://www.penguin.com.au/books/mindfulness-based-art-therapy-activities-9798886501223
+  - title: 'Art Is a Way of Knowing: A Guide to Self-Knowledge and Spiritual Fulfillment through Creativity (1995)'
+    by: Pat B. Allen
+    note: Written by a registered art therapist for anyone, artistic or not, who wants to use art-making to know themselves better. It draws on her own path as a student, art therapist, teacher and artist.
+    url: https://www.penguin.com.au/books/art-is-a-way-of-knowing-9781570620782
+  - title: The Art Therapy Sourcebook (2nd ed., 2006)
+    by: Cathy Malchiodi
+    note: Step-by-step exercises for stimulating creativity, with guidance on interpreting the resulting artwork.
+    url: https://mhprofessional.com/art-therapy-sourcebook-9780071468275-usa
 - id: gentle
   nav: Gentle reads
   title: Gentle first reads
@@ -53,10 +61,14 @@
     by: Susan Hogan and Annette Coulter
     note: Written for trainees. It covers working with children, couples, families and offenders, plus supervision and professional issues.
     url: https://www.routledge.com/9780415682152
+  - title: Art Psychotherapy (2nd ed., 2010)
+    by: Harriet Wadeson
+    note: A comprehensive 592-page text on the theory and practice of art therapy. It covers clinical considerations, education, history and treatment for a range of presenting problems, and its second edition adds chapters on trauma, crisis, multicultural considerations and community art therapy.
+    url: https://www.barnesandnoble.com/w/art-psychotherapy-harriet-wadeson/1100622988
 - id: theory
   nav: Theory
   title: Theory, the "why it works" books
-  intro: Art therapy draws on several schools of psychology. These books lay the schools side by side.
+  intro: Art therapy draws on several schools of psychology. The first two books lay the schools side by side. The rest go deeper into single founding ideas.
   items:
   - title: Art Therapy Theories, A Critical Introduction
     by: Susan Hogan (2015)
@@ -66,3 +78,15 @@
     by: edited by Judith Aron Rubin and Zachary Van Den Berg
     note: Different experts each explain one theoretical approach and show how it turns into technique, with case examples and over 100 images of client artwork.
     url: https://www.routledge.com/9781138884557
+  - title: 'Dynamically Oriented Art Therapy: Its Principles and Practice (1966)'
+    by: Margaret Naumburg
+    note: A founding text by one of the first major theorists of art therapy. It builds on Freudian theory and the idea that a person's fundamental thoughts and feelings come from the unconscious.
+    url: https://pep-web.org/search/document/PAQ.037.0141A
+  - title: 'Art as Therapy: Collected Papers (2000)'
+    by: Edith Kramer, edited by Lani Gerity
+    note: Papers by another pioneer, who argues that art-making itself is central to practice and cautions against making words primary and art secondary.
+    url: https://www.hachette.co.uk/titles/edith-kramer/art-as-therapy/9781853029028/
+  - title: 'Existential Art Therapy: The Canvas Mirror (3rd ed., 2009)'
+    by: Bruce L. Moon
+    note: Links art psychotherapy to the core questions of existentialism, drawing on the author's work with his patients. Long regarded as a classic.
+    url: https://bookstore.uu.edu/ebook/9780398085575
