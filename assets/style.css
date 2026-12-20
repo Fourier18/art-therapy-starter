@@ -41,7 +41,9 @@ a:hover { text-decoration-thickness: 2px; }
 }
 .bar { max-width: 50rem; margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
 .bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: .6rem; padding-bottom: .6rem; }
-.brand { font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--ink); text-decoration: none; }
+.brand { white-space: nowrap; font-family: var(--display); font-weight: 700; font-size: 1rem; color: var(--ink); text-decoration: none; }
+.theme-pick { display: flex; align-items: center; gap: .5rem; }
+.theme-label { white-space: nowrap; font-family: var(--display); font-weight: 500; font-size: .88rem; color: var(--muted); }
 .theme-pick select { font: inherit; font-size: .88rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .25rem .4rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
