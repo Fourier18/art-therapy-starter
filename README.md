@@ -1,6 +1,6 @@
 # Art Therapy, a Reading Reference
 
-A reference page of books and articles on art therapy. A core list of four books runs from a graphic-novel overview to clinical literature on addiction and trauma, shown as a ladder motif. Three shelves of free or lower-priced reading follow (addiction recovery, theory, and making art yourself), then a suggested-reading list of higher-priced books and a dropdown of related titles held by Petoskey District Library. Everything is presented as a reference, with no prescribed reading order. The page is laid out as a comic page, with the core list as panels of different sizes.
+A reference page of books and articles on art therapy. A core list of four books runs from an illustrated overview to clinical literature on addiction and trauma, shown as a ladder motif. Three shelves of free or lower-priced reading follow (addiction recovery, theory, and making art yourself), then a suggested-reading list of higher-priced books and a dropdown of related titles held by Petoskey District Library. Everything is presented as a reference, with no prescribed reading order. The page is laid out as a comic page, with the core list as panels of different sizes.
 
 ## Read it
 
